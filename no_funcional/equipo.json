@@ -1,0 +1,5 @@
+{
+  "cliente": {"so": "Windows 11", "cpu": "COMPLETAR (ej. Intel Core i5-1135G7, 4 núcleos / 8 hilos)", "ram_gb": "COMPLETAR", "disco": "COMPLETAR (SSD / HDD)", "navegador": "Google Chrome COMPLETAR versión"},
+  "servidor": {"descripcion": "Contenedores Docker en la misma máquina del cliente", "odoo": "odoo:18.0 (build COMPLETAR)", "postgres": "postgres:15", "docker_cpu_limite": "sin límite", "docker_ram_limite": "COMPLETAR (Docker Desktop > Settings > Resources)", "red": "localhost, sin red externa"},
+  "responsables": {"eficiencia": "COMPLETAR", "seguridad": "COMPLETAR", "indagacion": "COMPLETAR"}
+}

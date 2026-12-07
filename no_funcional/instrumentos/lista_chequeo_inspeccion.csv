@@ -1,0 +1,13 @@
+ID,Área,Verificación,Cómo verificar,Referencia,Resultado (Cumple / No cumple / No aplica),Evidencia (captura o texto),Responsable
+I1,Autenticación,La contraseña de la cuenta administradora no es la de fábrica,Iniciar sesión en Odoo > Ajustes > Usuarios y revisar con el responsable; el script 04 (A6) lo confirma automáticamente,ASVS 2.1 / Odoo hardening,,,
+I2,Autenticación,La contraseña maestra de bases de datos (admin_passwd en odoo.conf) no es la de fábrica,Revisar odoo.conf del contenedor (docker exec ... cat /etc/odoo/odoo.conf),Odoo hardening,,,
+I3,Autenticación,Existe política de longitud mínima de contraseña,Ajustes > Usuarios y compañías > Permisos de autenticación; probar crear contraseña de 3 caracteres,ASVS 2.1.1,,,
+I4,Autenticación,Autenticación de dos factores disponible y activable,Preferencias del usuario > Seguridad de la cuenta; módulo auth_totp instalado,ASVS 2.8,,,
+I5,Autorización,Los grupos de acceso siguen el principio de mínimo privilegio (ningún usuario operativo con Administración),Ajustes > Usuarios: revisar grupos de cada usuario,ASVS 4.1,,,
+I6,Autorización,Existen reglas de acceso (ir.model.access) para los modelos de Inventario,"Ajustes > Técnico > Seguridad > Derechos de acceso (modo desarrollador), filtrar stock.*",ASVS 4.1,,,
+I7,Configuración,El modo desarrollador (debug) no está activo por defecto,Revisar que la URL no incluya ?debug=1 y la configuración del servidor,ASVS 14.3,,,
+I8,Configuración,El selector/gestor de bases de datos no es accesible públicamente (list_db=False),Abrir /web/database/manager sin sesión; el script 04 (C10–C12) lo confirma,Odoo hardening,,,
+I9,Comunicaciones,El acceso en producción se hace por HTTPS (en el entorno local: documentar la limitación),Revisar el protocolo de la URL y el proxy inverso,ASVS 9.1,,,
+I10,Sesiones,Cerrar sesión invalida la sesión en el servidor,Script 04 (A4),ASVS 3.3,,,
+I11,Registro,Se registran los inicios de sesión (res.users.log / registros del servidor),"Ajustes > Técnico > Registro, o docker logs del contenedor",ASVS 7.1,,,
+I12,Mantenimiento,La versión de Odoo y de PostgreSQL es la última disponible de su rama,Ajustes > Acerca de; comparar con la imagen odoo:18.0 más reciente,ASVS 14.2,,,
