@@ -1,6 +1,6 @@
 {
   "entorno": {
-    "fecha": "2026-12-07 17:59:49",
+    "fecha": "2026-12-07 18:16:47",
     "url": "http://localhost:8069",
     "db": "calidad",
     "so_cliente": "Windows-11-10.0.26200-SP0",
@@ -34,53 +34,53 @@
       "n": 15,
       "errores": 0,
       "error_pct": 0.0,
-      "media": 39.9,
-      "mediana": 37.9,
-      "p95": 78.4,
-      "desv": 18.5,
-      "min": 15.6,
-      "max": 78.4,
-      "duracion_s": 8.8,
-      "rendimiento_req_s": 1.7
+      "media": 56.1,
+      "mediana": 47.3,
+      "p95": 194.7,
+      "desv": 40.2,
+      "min": 22.4,
+      "max": 194.7,
+      "duracion_s": 9.4,
+      "rendimiento_req_s": 1.6
     },
     "5": {
       "n": 75,
       "errores": 0,
       "error_pct": 0.0,
-      "media": 46.1,
-      "mediana": 43.1,
-      "p95": 96.7,
-      "desv": 24.3,
-      "min": 15.7,
-      "max": 133.6,
-      "duracion_s": 9.0,
-      "rendimiento_req_s": 8.31
+      "media": 55.1,
+      "mediana": 45.7,
+      "p95": 145.0,
+      "desv": 33.1,
+      "min": 19.8,
+      "max": 169.3,
+      "duracion_s": 9.4,
+      "rendimiento_req_s": 8.02
     },
     "10": {
       "n": 150,
       "errores": 0,
       "error_pct": 0.0,
-      "media": 59.4,
-      "mediana": 51.2,
-      "p95": 147.0,
-      "desv": 38.3,
-      "min": 15.8,
-      "max": 217.8,
-      "duracion_s": 10.1,
-      "rendimiento_req_s": 14.86
+      "media": 72.6,
+      "mediana": 51.6,
+      "p95": 275.0,
+      "desv": 66.4,
+      "min": 20.2,
+      "max": 330.8,
+      "duracion_s": 11.2,
+      "rendimiento_req_s": 13.43
     },
     "20": {
       "n": 300,
       "errores": 0,
       "error_pct": 0.0,
-      "media": 204.5,
-      "mediana": 160.8,
-      "p95": 563.5,
-      "desv": 146.1,
-      "min": 17.2,
-      "max": 638.1,
-      "duracion_s": 16.6,
-      "rendimiento_req_s": 18.07
+      "media": 251.4,
+      "mediana": 221.9,
+      "p95": 578.5,
+      "desv": 154.6,
+      "min": 27.7,
+      "max": 678.0,
+      "duracion_s": 16.7,
+      "rendimiento_req_s": 17.92
     }
   }
 }

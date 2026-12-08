@@ -29,16 +29,23 @@ def main():
     # --- categorías
     nombres = ["Ropa", "Hogar", "Electrónica", "Papelería", "Alimentos"]
     cats = []
+    padre = chk(kw("product.category", "search", [[["name", "=", "PNF"], ["parent_id", "=", False]]], {"order": "id"}), "buscar PNF")
+    if not padre:
+        padre = chk(kw("product.category", "create", [[{"name": "PNF"}]]), "crear PNF")
+    padre = padre[0]
     for n in nombres:
-        full = f"PNF / {n}"
-        ids = chk(kw("product.category", "search", [[["complete_name", "=", f"All / {full}"]]]), "buscar categoría")
+        ids = chk(kw("product.category", "search", [[["name", "=", n], ["parent_id", "=", padre]]], {"order": "id"}), "buscar categoría")
         if not ids:
-            padre = chk(kw("product.category", "search", [[["name", "=", "PNF"]]]), "buscar PNF")
-            if not padre:
-                padre = chk(kw("product.category", "create", [[{"name": "PNF"}]]), "crear PNF")
-            padre = padre[0] if isinstance(padre, list) else padre
             ids = chk(kw("product.category", "create", [[{"name": n, "parent_id": padre}]]), "crear categoría")
-        cats.append(ids[0] if isinstance(ids, list) else ids)
+        cats.append(ids[0])
+    # limpia categorías PNF duplicadas y vacías (creadas por una versión anterior de este script)
+    for n, keep in zip(nombres, cats):
+        ok, _, dup = kw("product.category", "search", [[["name", "=", n], ["parent_id", "=", padre], ["id", "!=", keep]]])
+        for d in (dup if ok else []):
+            ok2, _, usados = kw("product.template", "search_count", [[["categ_id", "=", d]]], {"context": {"active_test": False}})
+            if ok2 and usados == 0:
+                ok3, _, r = kw("product.category", "unlink", [[d]])
+                print(f"Categoría duplicada vacía {d} ({n}):", "eliminada" if ok3 else f"no se pudo eliminar ({str(r)[:80]})")
     print("Categorías:", cats)
 
     # --- productos

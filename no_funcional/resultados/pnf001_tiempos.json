@@ -1,6 +1,6 @@
 {
   "entorno": {
-    "fecha": "2026-12-07 17:57:26",
+    "fecha": "2026-12-07 18:26:23",
     "url": "http://localhost:8069",
     "db": "calidad",
     "so_cliente": "Windows-11-10.0.26200-SP0",
@@ -26,78 +26,78 @@
       "n": 30,
       "errores": 0,
       "error_pct": 0.0,
-      "media": 34.2,
-      "mediana": 30.6,
-      "p95": 52.0,
-      "desv": 9.3,
-      "min": 22.2,
-      "max": 59.4
+      "media": 36.7,
+      "mediana": 34.6,
+      "p95": 50.5,
+      "desv": 7.7,
+      "min": 26.3,
+      "max": 51.1
     },
     "O2 Buscar producto por texto": {
       "n": 30,
       "errores": 0,
       "error_pct": 0.0,
-      "media": 23.3,
-      "mediana": 19.3,
-      "p95": 36.7,
-      "desv": 7.3,
-      "min": 16.6,
-      "max": 41.9
+      "media": 30.8,
+      "mediana": 28.0,
+      "p95": 43.4,
+      "desv": 6.9,
+      "min": 21.0,
+      "max": 44.8
     },
     "O3 Abrir ficha de producto": {
       "n": 30,
       "errores": 0,
       "error_pct": 0.0,
-      "media": 53.6,
-      "mediana": 52.4,
-      "p95": 66.4,
-      "desv": 7.2,
-      "min": 43.0,
-      "max": 66.4
+      "media": 54.6,
+      "mediana": 51.5,
+      "p95": 79.3,
+      "desv": 9.1,
+      "min": 44.3,
+      "max": 84.0
     },
     "O4 Consultar existencias (80)": {
       "n": 30,
       "errores": 0,
       "error_pct": 0.0,
-      "media": 47.6,
-      "mediana": 44.8,
-      "p95": 64.5,
-      "desv": 8.0,
-      "min": 40.1,
-      "max": 76.8
+      "media": 51.8,
+      "mediana": 50.1,
+      "p95": 68.5,
+      "desv": 9.5,
+      "min": 41.6,
+      "max": 84.4
     },
     "O5 Listar reglas de reabastecimiento": {
       "n": 30,
       "errores": 0,
       "error_pct": 0.0,
-      "media": 29.3,
-      "mediana": 27.2,
-      "p95": 45.3,
-      "desv": 7.9,
-      "min": 21.3,
-      "max": 55.9
+      "media": 32.4,
+      "mediana": 27.7,
+      "p95": 48.9,
+      "desv": 8.8,
+      "min": 23.3,
+      "max": 52.1
     },
     "O6 Cargar la aplicación (HTML)": {
       "n": 30,
       "errores": 0,
       "error_pct": 0.0,
-      "media": 44.3,
-      "mediana": 40.3,
-      "p95": 67.4,
-      "desv": 10.3,
-      "min": 36.3,
-      "max": 84.6
+      "media": 44.0,
+      "mediana": 41.1,
+      "p95": 58.4,
+      "desv": 7.6,
+      "min": 36.1,
+      "max": 64.4
     },
     "O7 Crear producto": {
       "n": 30,
       "errores": 0,
       "error_pct": 0.0,
-      "media": 133.4,
-      "mediana": 128.4,
-      "p95": 164.4,
-      "desv": 13.6,
-      "min": 118.9,
-      "max": 166.5
+      "media": 132.4,
+      "mediana": 129.9,
+      "p95": 158.0,
+      "desv": 13.7,
+      "min": 117.5,
+      "max": 189.0
     }
   }
 }
