@@ -1,0 +1,107 @@
+{
+  "entorno": {
+    "fecha": "2026-12-07 18:15:06",
+    "url": "http://localhost:8069",
+    "db": "calidad",
+    "so_cliente": "Windows-11-10.0.26200-SP0",
+    "python": "3.15.2",
+    "cpu_logicas_cliente": 8,
+    "odoo": {
+      "server_version": "18.0-20261112",
+      "server_version_info": [
+        18,
+        0,
+        0,
+        "final",
+        0,
+        ""
+      ],
+      "server_serie": "18.0",
+      "protocol_version": 1
+    }
+  },
+  "navegador": "158.0.8127.89",
+  "n_por_pantalla": 10,
+  "pantallas": {
+    "P1 Lista de productos": {
+      "url": "http://localhost:8069/odoo/action-stock.product_template_action_product?view_type=list",
+      "visible": {
+        "n": 10,
+        "errores": 0,
+        "error_pct": 0.0,
+        "media": 1307.9,
+        "mediana": 1293.4,
+        "p95": 1454.2,
+        "desv": 88.1,
+        "min": 1185.7,
+        "max": 1454.2
+      },
+      "dom_content_loaded_media": 275.6,
+      "load_media": 276.2
+    },
+    "P2 Ficha de producto": {
+      "url": "http://localhost:8069/odoo/action-stock.product_template_action_product/255",
+      "visible": {
+        "n": 10,
+        "errores": 0,
+        "error_pct": 0.0,
+        "media": 1160.0,
+        "mediana": 1155.3,
+        "p95": 1331.4,
+        "desv": 84.3,
+        "min": 1059.9,
+        "max": 1331.4
+      },
+      "dom_content_loaded_media": 267.6,
+      "load_media": 268.2
+    },
+    "P3 Ajustes de inventario": {
+      "url": "http://localhost:8069/odoo/action-stock.action_view_inventory_tree",
+      "visible": {
+        "n": 10,
+        "errores": 0,
+        "error_pct": 0.0,
+        "media": 1423.8,
+        "mediana": 1375.5,
+        "p95": 1644.0,
+        "desv": 111.0,
+        "min": 1305.9,
+        "max": 1644.0
+      },
+      "dom_content_loaded_media": 297.4,
+      "load_media": 298.1
+    },
+    "P4 Reglas de reabastecimiento": {
+      "url": "http://localhost:8069/odoo/action-stock.action_orderpoint",
+      "visible": {
+        "n": 10,
+        "errores": 0,
+        "error_pct": 0.0,
+        "media": 1608.4,
+        "mediana": 1719.3,
+        "p95": 1988.1,
+        "desv": 284.9,
+        "min": 1244.1,
+        "max": 1988.1
+      },
+      "dom_content_loaded_media": 409.3,
+      "load_media": 410.2
+    },
+    "P5 Transferencias": {
+      "url": "http://localhost:8069/odoo/action-stock.action_picking_tree_all",
+      "visible": {
+        "n": 10,
+        "errores": 0,
+        "error_pct": 0.0,
+        "media": 1507.1,
+        "mediana": 1341.8,
+        "p95": 2004.7,
+        "desv": 281.4,
+        "min": 1291.3,
+        "max": 2004.7
+      },
+      "dom_content_loaded_media": 506.1,
+      "load_media": 507.1
+    }
+  }
+}

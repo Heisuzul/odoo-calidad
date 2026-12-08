@@ -1,0 +1,5 @@
+{
+  "cliente": {"so": "Windows 11", "cpu": "AMD Ryzen 5 3500U with Radeon Vega Mobile Gfx (2.10 GHz)", "ram_gb": "24,0 GB (21,9 GB usable)", "disco": "475gb (SSD)", "navegador": "Google Chrome 158.0.8127.89"},
+  "servidor": {"descripcion": "Contenedores Docker en la misma máquina del cliente", "odoo": "odoo:18.0 (build 18.0-20261112)", "postgres": "postgres:15", "docker_cpu_limite": "sin límite", "docker_ram_limite": "10.65GiB", "cpus_docker": 8, "red": "localhost, sin red externa"},
+  "responsables": {"eficiencia": "Ruben Dario Saa y Heidy Mina Garcia", "seguridad": "Heidy Mina Garcia y Kevin Esteban Burgos", "indagacion": "No se aplicó"}
+}

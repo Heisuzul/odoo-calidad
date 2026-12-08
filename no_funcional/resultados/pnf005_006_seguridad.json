@@ -1,0 +1,280 @@
+{
+  "entorno": {
+    "fecha": "2026-12-07 18:29:12",
+    "url": "http://localhost:8069",
+    "db": "calidad",
+    "so_cliente": "Windows-11-10.0.26200-SP0",
+    "python": "3.15.2",
+    "cpu_logicas_cliente": 8,
+    "odoo": {
+      "server_version": "18.0-20261112",
+      "server_version_info": [
+        18,
+        0,
+        0,
+        "final",
+        0,
+        ""
+      ],
+      "server_serie": "18.0",
+      "protocol_version": 1
+    }
+  },
+  "verificaciones": [
+    {
+      "id": "A1",
+      "criterio": "Autenticación",
+      "prueba": "Login con contraseña incorrecta",
+      "esperado": "Acceso denegado, sin uid",
+      "observado": "ok=False, mensaje='Access Denied'",
+      "resultado": "Cumple",
+      "evidencia": ""
+    },
+    {
+      "id": "A2",
+      "criterio": "Autenticación",
+      "prueba": "Mensaje de error igual para usuario existente e inexistente",
+      "esperado": "Mensajes idénticos (no revela qué usuarios existen)",
+      "observado": "existente='Access Denied'; inexistente='Access Denied'",
+      "resultado": "Cumple",
+      "evidencia": ""
+    },
+    {
+      "id": "A3",
+      "criterio": "Autenticación",
+      "prueba": "15 intentos fallidos seguidos y luego login correcto",
+      "esperado": "Bloqueo de cuenta o retardo progresivo",
+      "observado": "login correcto posterior: bloqueado (Too many login failures, please wait a bit before trying again.); tras esperar 70 s: recuperado; 1.º=686 ms, 15.º=30 ms",
+      "resultado": "Cumple",
+      "evidencia": "bloqueo temporal observado"
+    },
+    {
+      "id": "A4",
+      "criterio": "Autenticación",
+      "prueba": "Reutilizar la cookie de sesión tras cerrar sesión",
+      "esperado": "Rechazada",
+      "observado": "antes (sesión válida)=True, después de cerrar=False",
+      "resultado": "Cumple",
+      "evidencia": ""
+    },
+    {
+      "id": "A5",
+      "criterio": "Autenticación",
+      "prueba": "Consulta de productos sin iniciar sesión",
+      "esperado": "Rechazada",
+      "observado": "ok=False",
+      "resultado": "Cumple",
+      "evidencia": ""
+    },
+    {
+      "id": "A6",
+      "criterio": "Autenticación",
+      "prueba": "Ingreso con la credencial por defecto admin / admin",
+      "esperado": "Rechazado",
+      "observado": "ok=True, mensaje=''",
+      "resultado": "No cumple",
+      "evidencia": "la cuenta administradora usa la contraseña por defecto"
+    },
+    {
+      "id": "Z1",
+      "criterio": "Autorización",
+      "prueba": "Empleado básico lee existencias (stock.quant)",
+      "esperado": "Denegado (AccessError)",
+      "observado": "permitido",
+      "resultado": "No cumple",
+      "evidencia": ""
+    },
+    {
+      "id": "Z2",
+      "criterio": "Autorización",
+      "prueba": "Empleado básico crea una regla de reabastecimiento",
+      "esperado": "Denegado (AccessError)",
+      "observado": "denegado odoo.exceptions.AccessError",
+      "resultado": "Cumple",
+      "evidencia": ""
+    },
+    {
+      "id": "Z3",
+      "criterio": "Autorización",
+      "prueba": "Empleado básico lee parámetros del sistema (ir.config_parameter)",
+      "esperado": "Denegado (AccessError)",
+      "observado": "denegado odoo.exceptions.AccessError",
+      "resultado": "Cumple",
+      "evidencia": ""
+    },
+    {
+      "id": "Z4",
+      "criterio": "Autorización",
+      "prueba": "Empleado básico crea un usuario",
+      "esperado": "Denegado (AccessError)",
+      "observado": "denegado odoo.exceptions.AccessError",
+      "resultado": "Cumple",
+      "evidencia": ""
+    },
+    {
+      "id": "Z5",
+      "criterio": "Autorización",
+      "prueba": "Usuario de Inventario lee existencias",
+      "esperado": "Permitido",
+      "observado": "permitido",
+      "resultado": "Cumple",
+      "evidencia": ""
+    },
+    {
+      "id": "Z6",
+      "criterio": "Autorización",
+      "prueba": "Usuario de Inventario crea un usuario",
+      "esperado": "Denegado (AccessError)",
+      "observado": "denegado odoo.exceptions.AccessError",
+      "resultado": "Cumple",
+      "evidencia": ""
+    },
+    {
+      "id": "Z7",
+      "criterio": "Autorización",
+      "prueba": "Usuario de Inventario lee parámetros del sistema",
+      "esperado": "Denegado (AccessError)",
+      "observado": "denegado odoo.exceptions.AccessError",
+      "resultado": "Cumple",
+      "evidencia": ""
+    },
+    {
+      "id": "Z8",
+      "criterio": "Autorización",
+      "prueba": "Usuario de Inventario se asigna el grupo de administración (escalada de privilegios)",
+      "esperado": "Denegado",
+      "observado": "denegado",
+      "resultado": "Cumple",
+      "evidencia": ""
+    },
+    {
+      "id": "Z9",
+      "criterio": "Autorización",
+      "prueba": "Administrador lee existencias (control)",
+      "esperado": "Permitido",
+      "observado": "permitido",
+      "resultado": "Cumple",
+      "evidencia": ""
+    },
+    {
+      "id": "C1",
+      "criterio": "Confidencialidad",
+      "prueba": "Cookie de sesión con HttpOnly",
+      "esperado": "HttpOnly presente",
+      "observado": "presente",
+      "resultado": "Cumple",
+      "evidencia": "session_id=3I3OUmb0R38lF3ujWueZkz6F18HFykLLM9kDgwbE-j4mOtAXMTxIWvK75xiHEwxGVf2QTUb_KQDlk-BOByJC; Expires=Tue, 07 Dec 2027 23:27:44 GMT; Max-Age=604800; HttpOnly; Path=/ | session_id=3I3OUmb0R38lF3ujWu"
+    },
+    {
+      "id": "C2",
+      "criterio": "Confidencialidad",
+      "prueba": "Cookie de sesión con SameSite",
+      "esperado": "SameSite presente",
+      "observado": "ausente",
+      "resultado": "No cumple",
+      "evidencia": "session_id=3I3OUmb0R38lF3ujWueZkz6F18HFykLLM9kDgwbE-j4mOtAXMTxIWvK75xiHEwxGVf2QTUb_KQDlk-BOByJC; Expires=Tue, 07 Dec 2027 23:27:44 GMT; Max-Age=604800; HttpOnly; Path=/ | session_id=3I3OUmb0R38lF3ujWu"
+    },
+    {
+      "id": "C3",
+      "criterio": "Confidencialidad",
+      "prueba": "Cookie de sesión con atributo Secure",
+      "esperado": "Secure presente (en HTTPS)",
+      "observado": "ausente",
+      "resultado": "Informativo",
+      "evidencia": "El entorno local usa HTTP; Secure solo aplica con HTTPS"
+    },
+    {
+      "id": "C4",
+      "criterio": "Confidencialidad",
+      "prueba": "Cabecera X-Content-Type-Options",
+      "esperado": "Presente",
+      "observado": "nosniff",
+      "resultado": "Cumple",
+      "evidencia": ""
+    },
+    {
+      "id": "C5",
+      "criterio": "Confidencialidad",
+      "prueba": "Cabecera X-Frame-Options",
+      "esperado": "Presente",
+      "observado": "ausente",
+      "resultado": "No cumple",
+      "evidencia": ""
+    },
+    {
+      "id": "C6",
+      "criterio": "Confidencialidad",
+      "prueba": "Cabecera Content-Security-Policy",
+      "esperado": "Presente",
+      "observado": "ausente",
+      "resultado": "No cumple",
+      "evidencia": ""
+    },
+    {
+      "id": "C7",
+      "criterio": "Confidencialidad",
+      "prueba": "Cabecera Referrer-Policy",
+      "esperado": "Presente",
+      "observado": "ausente",
+      "resultado": "No cumple",
+      "evidencia": ""
+    },
+    {
+      "id": "C8",
+      "criterio": "Confidencialidad",
+      "prueba": "Cabecera Strict-Transport-Security",
+      "esperado": "Presente",
+      "observado": "ausente",
+      "resultado": "Informativo",
+      "evidencia": ""
+    },
+    {
+      "id": "C9",
+      "criterio": "Confidencialidad",
+      "prueba": "La cabecera Server no revela versiones",
+      "esperado": "Sin versión",
+      "observado": "Werkzeug/3.0.1 Python/3.12.3",
+      "resultado": "No cumple",
+      "evidencia": "Werkzeug/3.0.1 Python/3.12.3"
+    },
+    {
+      "id": "C10",
+      "criterio": "Confidencialidad",
+      "prueba": "Selector de bases de datos accesible sin sesión",
+      "esperado": "No accesible (403/404)",
+      "observado": "HTTP 200",
+      "resultado": "No cumple",
+      "evidencia": ""
+    },
+    {
+      "id": "C11",
+      "criterio": "Confidencialidad",
+      "prueba": "Gestor de bases de datos accesible sin sesión",
+      "esperado": "No accesible (403/404)",
+      "observado": "HTTP 200",
+      "resultado": "No cumple",
+      "evidencia": ""
+    },
+    {
+      "id": "C12",
+      "criterio": "Confidencialidad",
+      "prueba": "Lista de bases de datos expuesta por /web/database/list",
+      "esperado": "No expuesta",
+      "observado": "expuesta",
+      "resultado": "No cumple",
+      "evidencia": "['ZAP', 'calidad', 'ut_calidad']"
+    },
+    {
+      "id": "C13",
+      "criterio": "Confidencialidad",
+      "prueba": "Errores sin traza interna del servidor",
+      "esperado": "Sin 'Traceback' en la respuesta",
+      "observado": "con traza",
+      "resultado": "No cumple",
+      "evidencia": ""
+    }
+  ],
+  "cumple": 15,
+  "no_cumple": 11,
+  "no_evaluadas": 0
+}

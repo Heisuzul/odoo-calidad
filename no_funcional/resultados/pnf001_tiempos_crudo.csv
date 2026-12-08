@@ -1,0 +1,211 @@
+operacion,n,ms,ok
+O1 Listar productos (80),1,31.0,True
+O1 Listar productos (80),2,29.8,True
+O1 Listar productos (80),3,47.7,True
+O1 Listar productos (80),4,44.6,True
+O1 Listar productos (80),5,49.7,True
+O1 Listar productos (80),6,42.3,True
+O1 Listar productos (80),7,38.3,True
+O1 Listar productos (80),8,41.6,True
+O1 Listar productos (80),9,41.1,True
+O1 Listar productos (80),10,31.8,True
+O1 Listar productos (80),11,28.9,True
+O1 Listar productos (80),12,28.4,True
+O1 Listar productos (80),13,32.0,True
+O1 Listar productos (80),14,37.4,True
+O1 Listar productos (80),15,45.1,True
+O1 Listar productos (80),16,28.7,True
+O1 Listar productos (80),17,30.8,True
+O1 Listar productos (80),18,34.8,True
+O1 Listar productos (80),19,26.8,True
+O1 Listar productos (80),20,31.3,True
+O1 Listar productos (80),21,26.3,True
+O1 Listar productos (80),22,43.6,True
+O1 Listar productos (80),23,28.3,True
+O1 Listar productos (80),24,50.5,True
+O1 Listar productos (80),25,42.7,True
+O1 Listar productos (80),26,42.4,True
+O1 Listar productos (80),27,51.1,True
+O1 Listar productos (80),28,30.5,True
+O1 Listar productos (80),29,34.5,True
+O1 Listar productos (80),30,27.7,True
+O2 Buscar producto por texto,1,24.5,True
+O2 Buscar producto por texto,2,26.0,True
+O2 Buscar producto por texto,3,36.4,True
+O2 Buscar producto por texto,4,26.4,True
+O2 Buscar producto por texto,5,44.8,True
+O2 Buscar producto por texto,6,43.3,True
+O2 Buscar producto por texto,7,28.7,True
+O2 Buscar producto por texto,8,31.9,True
+O2 Buscar producto por texto,9,27.0,True
+O2 Buscar producto por texto,10,26.3,True
+O2 Buscar producto por texto,11,26.4,True
+O2 Buscar producto por texto,12,25.5,True
+O2 Buscar producto por texto,13,22.3,True
+O2 Buscar producto por texto,14,21.0,True
+O2 Buscar producto por texto,15,22.8,True
+O2 Buscar producto por texto,16,43.4,True
+O2 Buscar producto por texto,17,27.3,True
+O2 Buscar producto por texto,18,35.3,True
+O2 Buscar producto por texto,19,41.0,True
+O2 Buscar producto por texto,20,29.9,True
+O2 Buscar producto por texto,21,24.9,True
+O2 Buscar producto por texto,22,30.8,True
+O2 Buscar producto por texto,23,39.9,True
+O2 Buscar producto por texto,24,23.2,True
+O2 Buscar producto por texto,25,26.3,True
+O2 Buscar producto por texto,26,27.1,True
+O2 Buscar producto por texto,27,32.2,True
+O2 Buscar producto por texto,28,36.1,True
+O2 Buscar producto por texto,29,31.9,True
+O2 Buscar producto por texto,30,40.9,True
+O3 Abrir ficha de producto,1,84.0,True
+O3 Abrir ficha de producto,2,63.8,True
+O3 Abrir ficha de producto,3,55.7,True
+O3 Abrir ficha de producto,4,51.5,True
+O3 Abrir ficha de producto,5,59.5,True
+O3 Abrir ficha de producto,6,46.2,True
+O3 Abrir ficha de producto,7,51.2,True
+O3 Abrir ficha de producto,8,56.6,True
+O3 Abrir ficha de producto,9,47.7,True
+O3 Abrir ficha de producto,10,47.0,True
+O3 Abrir ficha de producto,11,55.3,True
+O3 Abrir ficha de producto,12,51.2,True
+O3 Abrir ficha de producto,13,79.3,True
+O3 Abrir ficha de producto,14,61.0,True
+O3 Abrir ficha de producto,15,47.4,True
+O3 Abrir ficha de producto,16,47.8,True
+O3 Abrir ficha de producto,17,52.5,True
+O3 Abrir ficha de producto,18,52.5,True
+O3 Abrir ficha de producto,19,59.8,True
+O3 Abrir ficha de producto,20,49.3,True
+O3 Abrir ficha de producto,21,48.8,True
+O3 Abrir ficha de producto,22,47.4,True
+O3 Abrir ficha de producto,23,47.8,True
+O3 Abrir ficha de producto,24,51.5,True
+O3 Abrir ficha de producto,25,58.1,True
+O3 Abrir ficha de producto,26,49.2,True
+O3 Abrir ficha de producto,27,54.3,True
+O3 Abrir ficha de producto,28,68.1,True
+O3 Abrir ficha de producto,29,49.9,True
+O3 Abrir ficha de producto,30,44.3,True
+O4 Consultar existencias (80),1,51.6,True
+O4 Consultar existencias (80),2,47.6,True
+O4 Consultar existencias (80),3,42.6,True
+O4 Consultar existencias (80),4,44.3,True
+O4 Consultar existencias (80),5,56.9,True
+O4 Consultar existencias (80),6,68.5,True
+O4 Consultar existencias (80),7,84.4,True
+O4 Consultar existencias (80),8,53.2,True
+O4 Consultar existencias (80),9,52.9,True
+O4 Consultar existencias (80),10,50.4,True
+O4 Consultar existencias (80),11,63.4,True
+O4 Consultar existencias (80),12,43.9,True
+O4 Consultar existencias (80),13,61.0,True
+O4 Consultar existencias (80),14,49.8,True
+O4 Consultar existencias (80),15,42.4,True
+O4 Consultar existencias (80),16,45.4,True
+O4 Consultar existencias (80),17,44.3,True
+O4 Consultar existencias (80),18,66.0,True
+O4 Consultar existencias (80),19,51.2,True
+O4 Consultar existencias (80),20,42.4,True
+O4 Consultar existencias (80),21,60.2,True
+O4 Consultar existencias (80),22,44.6,True
+O4 Consultar existencias (80),23,47.0,True
+O4 Consultar existencias (80),24,48.4,True
+O4 Consultar existencias (80),25,41.6,True
+O4 Consultar existencias (80),26,42.0,True
+O4 Consultar existencias (80),27,55.0,True
+O4 Consultar existencias (80),28,55.4,True
+O4 Consultar existencias (80),29,45.1,True
+O4 Consultar existencias (80),30,54.0,True
+O5 Listar reglas de reabastecimiento,1,35.4,True
+O5 Listar reglas de reabastecimiento,2,30.7,True
+O5 Listar reglas de reabastecimiento,3,30.0,True
+O5 Listar reglas de reabastecimiento,4,29.6,True
+O5 Listar reglas de reabastecimiento,5,26.3,True
+O5 Listar reglas de reabastecimiento,6,52.1,True
+O5 Listar reglas de reabastecimiento,7,38.6,True
+O5 Listar reglas de reabastecimiento,8,26.0,True
+O5 Listar reglas de reabastecimiento,9,26.4,True
+O5 Listar reglas de reabastecimiento,10,23.3,True
+O5 Listar reglas de reabastecimiento,11,26.6,True
+O5 Listar reglas de reabastecimiento,12,28.5,True
+O5 Listar reglas de reabastecimiento,13,24.9,True
+O5 Listar reglas de reabastecimiento,14,26.5,True
+O5 Listar reglas de reabastecimiento,15,47.3,True
+O5 Listar reglas de reabastecimiento,16,27.6,True
+O5 Listar reglas de reabastecimiento,17,45.7,True
+O5 Listar reglas de reabastecimiento,18,25.6,True
+O5 Listar reglas de reabastecimiento,19,24.3,True
+O5 Listar reglas de reabastecimiento,20,24.4,True
+O5 Listar reglas de reabastecimiento,21,26.0,True
+O5 Listar reglas de reabastecimiento,22,41.4,True
+O5 Listar reglas de reabastecimiento,23,45.3,True
+O5 Listar reglas de reabastecimiento,24,48.9,True
+O5 Listar reglas de reabastecimiento,25,27.7,True
+O5 Listar reglas de reabastecimiento,26,46.9,True
+O5 Listar reglas de reabastecimiento,27,27.2,True
+O5 Listar reglas de reabastecimiento,28,25.0,True
+O5 Listar reglas de reabastecimiento,29,26.4,True
+O5 Listar reglas de reabastecimiento,30,37.6,True
+O6 Cargar la aplicación (HTML),1,37.8,True
+O6 Cargar la aplicación (HTML),2,36.4,True
+O6 Cargar la aplicación (HTML),3,53.4,True
+O6 Cargar la aplicación (HTML),4,37.4,True
+O6 Cargar la aplicación (HTML),5,40.4,True
+O6 Cargar la aplicación (HTML),6,47.0,True
+O6 Cargar la aplicación (HTML),7,41.3,True
+O6 Cargar la aplicación (HTML),8,37.1,True
+O6 Cargar la aplicación (HTML),9,46.0,True
+O6 Cargar la aplicación (HTML),10,38.2,True
+O6 Cargar la aplicación (HTML),11,42.0,True
+O6 Cargar la aplicación (HTML),12,40.3,True
+O6 Cargar la aplicación (HTML),13,50.1,True
+O6 Cargar la aplicación (HTML),14,37.7,True
+O6 Cargar la aplicación (HTML),15,58.3,True
+O6 Cargar la aplicación (HTML),16,64.4,True
+O6 Cargar la aplicación (HTML),17,38.8,True
+O6 Cargar la aplicación (HTML),18,40.9,True
+O6 Cargar la aplicación (HTML),19,36.8,True
+O6 Cargar la aplicación (HTML),20,38.0,True
+O6 Cargar la aplicación (HTML),21,40.2,True
+O6 Cargar la aplicación (HTML),22,36.1,True
+O6 Cargar la aplicación (HTML),23,58.4,True
+O6 Cargar la aplicación (HTML),24,44.1,True
+O6 Cargar la aplicación (HTML),25,43.4,True
+O6 Cargar la aplicación (HTML),26,41.7,True
+O6 Cargar la aplicación (HTML),27,45.0,True
+O6 Cargar la aplicación (HTML),28,39.8,True
+O6 Cargar la aplicación (HTML),29,55.2,True
+O6 Cargar la aplicación (HTML),30,53.8,True
+O7 Crear producto,1,124.7,True
+O7 Crear producto,2,134.8,True
+O7 Crear producto,3,146.0,True
+O7 Crear producto,4,132.4,True
+O7 Crear producto,5,133.8,True
+O7 Crear producto,6,140.1,True
+O7 Crear producto,7,158.0,True
+O7 Crear producto,8,124.7,True
+O7 Crear producto,9,123.3,True
+O7 Crear producto,10,123.8,True
+O7 Crear producto,11,127.6,True
+O7 Crear producto,12,121.8,True
+O7 Crear producto,13,125.2,True
+O7 Crear producto,14,131.3,True
+O7 Crear producto,15,133.6,True
+O7 Crear producto,16,128.5,True
+O7 Crear producto,17,135.5,True
+O7 Crear producto,18,189.0,True
+O7 Crear producto,19,135.3,True
+O7 Crear producto,20,123.3,True
+O7 Crear producto,21,128.3,True
+O7 Crear producto,22,117.5,True
+O7 Crear producto,23,131.4,True
+O7 Crear producto,24,121.1,True
+O7 Crear producto,25,122.3,True
+O7 Crear producto,26,141.9,True
+O7 Crear producto,27,122.1,True
+O7 Crear producto,28,134.7,True
+O7 Crear producto,29,118.6,True
+O7 Crear producto,30,141.9,True
