@@ -708,7 +708,7 @@ def main():
         ["common.py", "Cliente de sesión de Odoo, cálculo de estadísticos y operaciones medidas"],
         ["00_preparar_datos.py", "Crea 200 productos, 5 categorías, 20 reglas y dos usuarios de prueba (idempotente)"],
         ["01_tiempos_respuesta.py … 05_zap_baseline.py", "Scripts de cada escenario (sección 3.2)"],
-        ["run_all.py", "Ejecuta los scripts 01 a 04 en orden"],
+        ["ejecutar_todo.py", "Inicia los contenedores, prepara datos y cuentas PNF, ejecuta los scripts 01 a 05 y genera el informe; --sin-informe omite la generación"],
         ["generar_informe.py", "Genera este informe a partir de resultados/"],
         ["instrumentos/", "Lista de chequeo de inspección y cuestionario de percepción"],
         ["resultados/", "Salidas crudas (JSON y CSV), informe de ZAP y evidencias (capturas)"],

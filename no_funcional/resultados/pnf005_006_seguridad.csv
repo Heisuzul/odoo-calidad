@@ -1,7 +1,7 @@
 id,criterio,prueba,esperado,observado,resultado,evidencia
 A1,Autenticación,Login con contraseña incorrecta,"Acceso denegado, sin uid","ok=False, mensaje='Access Denied'",Cumple,
 A2,Autenticación,Mensaje de error igual para usuario existente e inexistente,Mensajes idénticos (no revela qué usuarios existen),existente='Access Denied'; inexistente='Access Denied',Cumple,
-A3,Autenticación,15 intentos fallidos seguidos y luego login correcto,Bloqueo de cuenta o retardo progresivo,"login correcto posterior: bloqueado (Too many login failures, please wait a bit before trying again.); tras esperar 70 s: recuperado; 1.º=686 ms, 15.º=30 ms",Cumple,bloqueo temporal observado
+A3,Autenticación,15 intentos fallidos seguidos y luego login correcto,Bloqueo de cuenta o retardo progresivo,"login correcto posterior: bloqueado (Too many login failures, please wait a bit before trying again.); tras esperar 70 s: recuperado; 1.º=556 ms, 15.º=23 ms",Cumple,bloqueo temporal observado
 A4,Autenticación,Reutilizar la cookie de sesión tras cerrar sesión,Rechazada,"antes (sesión válida)=True, después de cerrar=False",Cumple,
 A5,Autenticación,Consulta de productos sin iniciar sesión,Rechazada,ok=False,Cumple,
 A6,Autenticación,Ingreso con la credencial por defecto admin / admin,Rechazado,"ok=True, mensaje=''",No cumple,la cuenta administradora usa la contraseña por defecto
@@ -14,8 +14,8 @@ Z6,Autorización,Usuario de Inventario crea un usuario,Denegado (AccessError),de
 Z7,Autorización,Usuario de Inventario lee parámetros del sistema,Denegado (AccessError),denegado odoo.exceptions.AccessError,Cumple,
 Z8,Autorización,Usuario de Inventario se asigna el grupo de administración (escalada de privilegios),Denegado,denegado,Cumple,
 Z9,Autorización,Administrador lee existencias (control),Permitido,permitido,Cumple,
-C1,Confidencialidad,Cookie de sesión con HttpOnly,HttpOnly presente,presente,Cumple,"session_id=3I3OUmb0R38lF3ujWueZkz6F18HFykLLM9kDgwbE-j4mOtAXMTxIWvK75xiHEwxGVf2QTUb_KQDlk-BOByJC; Expires=Tue, 07 Dec 2027 23:27:44 GMT; Max-Age=604800; HttpOnly; Path=/ | session_id=3I3OUmb0R38lF3ujWu"
-C2,Confidencialidad,Cookie de sesión con SameSite,SameSite presente,ausente,No cumple,"session_id=3I3OUmb0R38lF3ujWueZkz6F18HFykLLM9kDgwbE-j4mOtAXMTxIWvK75xiHEwxGVf2QTUb_KQDlk-BOByJC; Expires=Tue, 07 Dec 2027 23:27:44 GMT; Max-Age=604800; HttpOnly; Path=/ | session_id=3I3OUmb0R38lF3ujWu"
+C1,Confidencialidad,Cookie de sesión con HttpOnly,HttpOnly presente,presente,Cumple,"session_id=_ptuW57yyoCjoza9zgHJMnieEPm2-Hr9Ui7gGlCEl9Nb1m12xTE_VmiHVBgg5gLGKxxURmK5T9PbNIh39Ir2; Expires=Wed, 08 Dec 2027 23:56:16 GMT; Max-Age=604800; HttpOnly; Path=/ | session_id=_ptuW57yyoCjoza9zg"
+C2,Confidencialidad,Cookie de sesión con SameSite,SameSite presente,ausente,No cumple,"session_id=_ptuW57yyoCjoza9zgHJMnieEPm2-Hr9Ui7gGlCEl9Nb1m12xTE_VmiHVBgg5gLGKxxURmK5T9PbNIh39Ir2; Expires=Wed, 08 Dec 2027 23:56:16 GMT; Max-Age=604800; HttpOnly; Path=/ | session_id=_ptuW57yyoCjoza9zg"
 C3,Confidencialidad,Cookie de sesión con atributo Secure,Secure presente (en HTTPS),ausente,Informativo,El entorno local usa HTTP; Secure solo aplica con HTTPS
 C4,Confidencialidad,Cabecera X-Content-Type-Options,Presente,nosniff,Cumple,
 C5,Confidencialidad,Cabecera X-Frame-Options,Presente,ausente,No cumple,
@@ -25,5 +25,5 @@ C8,Confidencialidad,Cabecera Strict-Transport-Security,Presente,ausente,Informat
 C9,Confidencialidad,La cabecera Server no revela versiones,Sin versión,Werkzeug/3.0.1 Python/3.12.3,No cumple,Werkzeug/3.0.1 Python/3.12.3
 C10,Confidencialidad,Selector de bases de datos accesible sin sesión,No accesible (403/404),HTTP 200,No cumple,
 C11,Confidencialidad,Gestor de bases de datos accesible sin sesión,No accesible (403/404),HTTP 200,No cumple,
-C12,Confidencialidad,Lista de bases de datos expuesta por /web/database/list,No expuesta,expuesta,No cumple,"['ZAP', 'calidad', 'ut_calidad']"
+C12,Confidencialidad,Lista de bases de datos expuesta por /web/database/list,No expuesta,expuesta,No cumple,"['ZAP', 'calidad']"
 C13,Confidencialidad,Errores sin traza interna del servidor,Sin 'Traceback' en la respuesta,con traza,No cumple,

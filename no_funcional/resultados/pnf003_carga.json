@@ -1,11 +1,11 @@
 {
   "entorno": {
-    "fecha": "2026-12-07 18:16:47",
+    "fecha": "2026-12-08 18:55:14",
     "url": "http://localhost:8069",
     "db": "calidad",
     "so_cliente": "Windows-11-10.0.26200-SP0",
-    "python": "3.15.2",
-    "cpu_logicas_cliente": 8,
+    "python": "3.13.2",
+    "cpu_logicas_cliente": 4,
     "odoo": {
       "server_version": "18.0-20261112",
       "server_version_info": [
@@ -34,53 +34,53 @@
       "n": 15,
       "errores": 0,
       "error_pct": 0.0,
-      "media": 56.1,
-      "mediana": 47.3,
-      "p95": 194.7,
-      "desv": 40.2,
-      "min": 22.4,
-      "max": 194.7,
-      "duracion_s": 9.4,
-      "rendimiento_req_s": 1.6
+      "media": 49.4,
+      "mediana": 57.3,
+      "p95": 66.8,
+      "desv": 17.8,
+      "min": 18.4,
+      "max": 66.8,
+      "duracion_s": 8.4,
+      "rendimiento_req_s": 1.78
     },
     "5": {
       "n": 75,
       "errores": 0,
       "error_pct": 0.0,
-      "media": 55.1,
-      "mediana": 45.7,
-      "p95": 145.0,
-      "desv": 33.1,
-      "min": 19.8,
-      "max": 169.3,
-      "duracion_s": 9.4,
-      "rendimiento_req_s": 8.02
+      "media": 44.6,
+      "mediana": 36.7,
+      "p95": 98.7,
+      "desv": 23.3,
+      "min": 17.7,
+      "max": 118.8,
+      "duracion_s": 8.8,
+      "rendimiento_req_s": 8.49
     },
     "10": {
       "n": 150,
       "errores": 0,
       "error_pct": 0.0,
-      "media": 72.6,
-      "mediana": 51.6,
-      "p95": 275.0,
-      "desv": 66.4,
-      "min": 20.2,
-      "max": 330.8,
-      "duracion_s": 11.2,
-      "rendimiento_req_s": 13.43
+      "media": 51.9,
+      "mediana": 38.8,
+      "p95": 161.3,
+      "desv": 40.0,
+      "min": 13.9,
+      "max": 210.2,
+      "duracion_s": 9.9,
+      "rendimiento_req_s": 15.2
     },
     "20": {
       "n": 300,
       "errores": 0,
       "error_pct": 0.0,
-      "media": 251.4,
-      "mediana": 221.9,
-      "p95": 578.5,
-      "desv": 154.6,
-      "min": 27.7,
-      "max": 678.0,
-      "duracion_s": 16.7,
-      "rendimiento_req_s": 17.92
+      "media": 97.5,
+      "mediana": 67.2,
+      "p95": 303.6,
+      "desv": 99.4,
+      "min": 13.2,
+      "max": 511.3,
+      "duracion_s": 13.1,
+      "rendimiento_req_s": 22.88
     }
   }
 }

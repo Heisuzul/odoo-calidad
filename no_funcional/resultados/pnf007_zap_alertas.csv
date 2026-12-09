@@ -1,17 +1,17 @@
 alerta,riesgo,instancias,cwe
 Absence of Anti-CSRF Tokens,Medium (Low),5,352
 Content Security Policy (CSP) Header Not Set,Medium (High),5,693
-Missing Anti-clickjacking Header,Medium (Medium),5,1021
-Cookie without SameSite Attribute,Low (Medium),3,1275
+Missing Anti-clickjacking Header,Medium (Medium),3,1021
+Application Error Disclosure,Low (Medium),3,550
+Cookie without SameSite Attribute,Low (Medium),5,1275
 Cross-Origin-Embedder-Policy Header Missing or Invalid,Low (Medium),2,693
 Cross-Origin-Opener-Policy Header Missing or Invalid,Low (Medium),2,693
 Cross-Origin-Resource-Policy Header Missing or Invalid,Low (Medium),5,693
+Information Disclosure - Debug Error Messages,Low (Medium),3,1295
 Permissions Policy Header Not Set,Low (Medium),5,693
 "Server Leaks Version Information via ""Server"" HTTP Response Header Field",Low (High),5,497
 Authentication Request Identified,Informational (Low),1,-1
 Information Disclosure - Suspicious Comments,Informational (Medium),5,615
-Modern Web Application,Informational (Medium),3,-1
 Non-Storable Content,Informational (Medium),4,524
-Session Management Response Identified,Informational (Medium),3,-1
+Session Management Response Identified,Informational (Medium),6,-1
 Storable and Cacheable Content,Informational (Medium),5,524
-User Controllable HTML Element Attribute (Potential XSS),Informational (Low),11,20

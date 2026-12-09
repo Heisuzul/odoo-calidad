@@ -1,11 +1,11 @@
 {
   "entorno": {
-    "fecha": "2026-12-07 18:29:12",
+    "fecha": "2026-12-08 18:57:41",
     "url": "http://localhost:8069",
     "db": "calidad",
     "so_cliente": "Windows-11-10.0.26200-SP0",
-    "python": "3.15.2",
-    "cpu_logicas_cliente": 8,
+    "python": "3.13.2",
+    "cpu_logicas_cliente": 4,
     "odoo": {
       "server_version": "18.0-20261112",
       "server_version_info": [
@@ -44,7 +44,7 @@
       "criterio": "Autenticación",
       "prueba": "15 intentos fallidos seguidos y luego login correcto",
       "esperado": "Bloqueo de cuenta o retardo progresivo",
-      "observado": "login correcto posterior: bloqueado (Too many login failures, please wait a bit before trying again.); tras esperar 70 s: recuperado; 1.º=686 ms, 15.º=30 ms",
+      "observado": "login correcto posterior: bloqueado (Too many login failures, please wait a bit before trying again.); tras esperar 70 s: recuperado; 1.º=556 ms, 15.º=23 ms",
       "resultado": "Cumple",
       "evidencia": "bloqueo temporal observado"
     },
@@ -163,7 +163,7 @@
       "esperado": "HttpOnly presente",
       "observado": "presente",
       "resultado": "Cumple",
-      "evidencia": "session_id=3I3OUmb0R38lF3ujWueZkz6F18HFykLLM9kDgwbE-j4mOtAXMTxIWvK75xiHEwxGVf2QTUb_KQDlk-BOByJC; Expires=Tue, 07 Dec 2027 23:27:44 GMT; Max-Age=604800; HttpOnly; Path=/ | session_id=3I3OUmb0R38lF3ujWu"
+      "evidencia": "session_id=_ptuW57yyoCjoza9zgHJMnieEPm2-Hr9Ui7gGlCEl9Nb1m12xTE_VmiHVBgg5gLGKxxURmK5T9PbNIh39Ir2; Expires=Wed, 08 Dec 2027 23:56:16 GMT; Max-Age=604800; HttpOnly; Path=/ | session_id=_ptuW57yyoCjoza9zg"
     },
     {
       "id": "C2",
@@ -172,7 +172,7 @@
       "esperado": "SameSite presente",
       "observado": "ausente",
       "resultado": "No cumple",
-      "evidencia": "session_id=3I3OUmb0R38lF3ujWueZkz6F18HFykLLM9kDgwbE-j4mOtAXMTxIWvK75xiHEwxGVf2QTUb_KQDlk-BOByJC; Expires=Tue, 07 Dec 2027 23:27:44 GMT; Max-Age=604800; HttpOnly; Path=/ | session_id=3I3OUmb0R38lF3ujWu"
+      "evidencia": "session_id=_ptuW57yyoCjoza9zgHJMnieEPm2-Hr9Ui7gGlCEl9Nb1m12xTE_VmiHVBgg5gLGKxxURmK5T9PbNIh39Ir2; Expires=Wed, 08 Dec 2027 23:56:16 GMT; Max-Age=604800; HttpOnly; Path=/ | session_id=_ptuW57yyoCjoza9zg"
     },
     {
       "id": "C3",
@@ -262,7 +262,7 @@
       "esperado": "No expuesta",
       "observado": "expuesta",
       "resultado": "No cumple",
-      "evidencia": "['ZAP', 'calidad', 'ut_calidad']"
+      "evidencia": "['ZAP', 'calidad']"
     },
     {
       "id": "C13",

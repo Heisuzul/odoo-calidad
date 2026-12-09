@@ -1,541 +1,541 @@
 nivel_vu,vu,operacion,ms,ok,t
-1,0,O1 Listar productos (80),75.7,True,1796685410.1139545
-1,0,O5 Listar reglas de reabastecimiento,194.7,True,1796685410.520349
-1,0,O1 Listar productos (80),47.3,True,1796685411.1748772
-1,0,O5 Listar reglas de reabastecimiento,42.6,True,1796685411.7766006
-1,0,O4 Consultar existencias (80),65.3,True,1796685412.268522
-1,0,O5 Listar reglas de reabastecimiento,37.9,True,1796685412.848515
-1,0,O4 Consultar existencias (80),64.0,True,1796685413.4236276
-1,0,O5 Listar reglas de reabastecimiento,22.4,True,1796685413.9885895
-1,0,O1 Listar productos (80),49.1,True,1796685414.3877726
-1,0,O1 Listar productos (80),27.1,True,1796685414.883319
-1,0,O1 Listar productos (80),30.2,True,1796685415.226354
-1,0,O4 Consultar existencias (80),51.3,True,1796685415.6374907
-1,0,O2 Buscar producto por texto,24.9,True,1796685416.1612763
-1,0,O3 Abrir ficha de producto,65.8,True,1796685416.545427
-1,0,O3 Abrir ficha de producto,42.7,True,1796685417.2034328
-5,1,O5 Listar reglas de reabastecimiento,99.1,True,1796685424.4905307
-5,4,O5 Listar reglas de reabastecimiento,134.2,True,1796685424.4913046
-5,2,O1 Listar productos (80),139.8,True,1796685424.4906998
-5,0,O1 Listar productos (80),147.1,True,1796685424.491034
-5,3,O3 Abrir ficha de producto,169.3,True,1796685424.490845
-5,2,O3 Abrir ficha de producto,63.9,True,1796685424.8876195
-5,4,O1 Listar productos (80),31.5,True,1796685424.9413638
-5,1,O4 Consultar existencias (80),38.6,True,1796685425.0052345
-5,0,O4 Consultar existencias (80),42.0,True,1796685425.0974257
-5,3,O5 Listar reglas de reabastecimiento,24.5,True,1796685425.1470928
-5,4,O1 Listar productos (80),30.1,True,1796685425.3212695
-5,1,O5 Listar reglas de reabastecimiento,33.9,True,1796685425.4136918
-5,2,O4 Consultar existencias (80),74.5,True,1796685425.4911609
-5,3,O3 Abrir ficha de producto,70.2,True,1796685425.5717165
-5,0,O5 Listar reglas de reabastecimiento,32.7,True,1796685425.696488
-5,4,O4 Consultar existencias (80),57.5,True,1796685425.7225814
-5,1,O5 Listar reglas de reabastecimiento,41.1,True,1796685425.9983754
-5,2,O2 Buscar producto por texto,44.7,True,1796685426.1335
-5,0,O1 Listar productos (80),46.4,True,1796685426.1350095
-5,3,O5 Listar reglas de reabastecimiento,27.7,True,1796685426.1803732
-5,4,O5 Listar reglas de reabastecimiento,32.5,True,1796685426.3029802
-5,1,O4 Consultar existencias (80),59.0,True,1796685426.3299756
-5,3,O2 Buscar producto por texto,42.0,True,1796685426.449916
-5,4,O1 Listar productos (80),59.4,True,1796685426.724368
-5,1,O5 Listar reglas de reabastecimiento,108.3,True,1796685426.7829242
-5,0,O4 Consultar existencias (80),165.3,True,1796685426.7372239
-5,2,O4 Consultar existencias (80),145.0,True,1796685426.7637746
-5,3,O5 Listar reglas de reabastecimiento,38.0,True,1796685427.0324225
-5,4,O4 Consultar existencias (80),63.7,True,1796685427.0862184
-5,1,O3 Abrir ficha de producto,51.6,True,1796685427.2524884
-5,2,O1 Listar productos (80),43.6,True,1796685427.3291001
-5,0,O5 Listar reglas de reabastecimiento,26.8,True,1796685427.5033288
-5,4,O4 Consultar existencias (80),57.0,True,1796685427.5240064
-5,3,O4 Consultar existencias (80),60.4,True,1796685427.5503612
-5,2,O2 Buscar producto por texto,32.4,True,1796685427.5871756
-5,1,O5 Listar reglas de reabastecimiento,33.6,True,1796685427.8372262
-5,4,O4 Consultar existencias (80),61.6,True,1796685427.926294
-5,3,O4 Consultar existencias (80),82.5,True,1796685427.9154701
-5,2,O3 Abrir ficha de producto,50.8,True,1796685428.0143805
-5,0,O3 Abrir ficha de producto,57.6,True,1796685428.0519528
-5,1,O4 Consultar existencias (80),59.1,True,1796685428.3781085
-5,4,O5 Listar reglas de reabastecimiento,44.2,True,1796685428.4122572
-5,2,O2 Buscar producto por texto,21.9,True,1796685428.4487085
-5,3,O4 Consultar existencias (80),42.8,True,1796685428.561447
-5,0,O3 Abrir ficha de producto,57.4,True,1796685428.6344912
-5,1,O3 Abrir ficha de producto,60.3,True,1796685428.7419927
-5,2,O4 Consultar existencias (80),47.6,True,1796685429.0079908
-5,1,O2 Buscar producto por texto,35.0,True,1796685429.041488
-5,4,O4 Consultar existencias (80),54.6,True,1796685429.0440466
-5,3,O5 Listar reglas de reabastecimiento,27.6,True,1796685429.181087
-5,0,O1 Listar productos (80),26.9,True,1796685429.2538764
-5,1,O2 Buscar producto por texto,19.8,True,1796685429.3140497
-5,4,O5 Listar reglas de reabastecimiento,41.4,True,1796685429.4797015
-5,2,O5 Listar reglas de reabastecimiento,40.2,True,1796685429.6231596
-5,1,O3 Abrir ficha de producto,55.3,True,1796685429.633269
-5,0,O2 Buscar producto por texto,24.8,True,1796685429.7254505
-5,4,O1 Listar productos (80),33.6,True,1796685429.7395217
-5,3,O4 Consultar existencias (80),48.4,True,1796685429.7818766
-5,0,O2 Buscar producto por texto,33.8,True,1796685430.0763261
-5,1,O5 Listar reglas de reabastecimiento,28.8,True,1796685430.1429484
-5,2,O4 Consultar existencias (80),62.3,True,1796685430.1310055
-5,4,O5 Listar reglas de reabastecimiento,43.0,True,1796685430.207568
-5,3,O4 Consultar existencias (80),68.2,True,1796685430.3068805
-5,1,O2 Buscar producto por texto,29.5,True,1796685430.4245105
-5,0,O5 Listar reglas de reabastecimiento,45.7,True,1796685430.5286875
-5,4,O3 Abrir ficha de producto,54.3,True,1796685430.567473
-5,2,O2 Buscar producto por texto,30.4,True,1796685430.633497
-5,3,O2 Buscar producto por texto,27.0,True,1796685430.8434765
-5,0,O1 Listar productos (80),26.1,True,1796685430.9776814
-5,2,O1 Listar productos (80),30.0,True,1796685431.072451
-5,3,O3 Abrir ficha de producto,73.4,True,1796685431.2212362
-5,2,O1 Listar productos (80),48.9,True,1796685431.3240988
-5,0,O1 Listar productos (80),32.6,True,1796685431.3604195
-5,0,O3 Abrir ficha de producto,66.6,True,1796685431.7245717
-5,3,O4 Consultar existencias (80),70.6,True,1796685431.7535748
-10,3,O5 Listar reglas de reabastecimiento,141.5,True,1796685440.2736828
-10,2,O2 Buscar producto por texto,242.8,True,1796685440.2727346
-10,4,O2 Buscar producto por texto,275.0,True,1796685440.2734404
-10,8,O4 Consultar existencias (80),278.0,True,1796685440.272203
-10,7,O5 Listar reglas de reabastecimiento,295.9,True,1796685440.2730525
-10,6,O5 Listar reglas de reabastecimiento,304.1,True,1796685440.2731934
-10,5,O2 Buscar producto por texto,305.6,True,1796685440.2729084
-10,1,O5 Listar reglas de reabastecimiento,307.0,True,1796685440.2724752
-10,0,O5 Listar reglas de reabastecimiento,327.5,True,1796685440.2723403
-10,9,O4 Consultar existencias (80),330.8,True,1796685440.2735662
-10,3,O4 Consultar existencias (80),44.7,True,1796685440.7506506
-10,8,O2 Buscar producto por texto,53.9,True,1796685440.7865698
-10,1,O1 Listar productos (80),44.4,True,1796685440.7985384
-10,6,O5 Listar reglas de reabastecimiento,45.3,True,1796685440.8558667
-10,7,O2 Buscar producto por texto,34.8,True,1796685440.9294794
-10,2,O2 Buscar producto por texto,22.7,True,1796685440.9554298
-10,0,O3 Abrir ficha de producto,57.1,True,1796685441.0182443
-10,4,O4 Consultar existencias (80),54.8,True,1796685441.020654
-10,8,O4 Consultar existencias (80),56.8,True,1796685441.0925517
-10,5,O2 Buscar producto por texto,42.6,True,1796685441.1477532
-10,9,O3 Abrir ficha de producto,77.8,True,1796685441.1416025
-10,3,O3 Abrir ficha de producto,62.9,True,1796685441.1900463
-10,1,O4 Consultar existencias (80),71.9,True,1796685441.2558582
-10,2,O3 Abrir ficha de producto,76.9,True,1796685441.2531147
-10,7,O4 Consultar existencias (80),45.2,True,1796685441.4293346
-10,6,O1 Listar productos (80),46.9,True,1796685441.459798
-10,8,O5 Listar reglas de reabastecimiento,54.3,True,1796685441.4875424
-10,0,O3 Abrir ficha de producto,78.9,True,1796685441.4892035
-10,5,O1 Listar productos (80),39.4,True,1796685441.5763066
-10,1,O4 Consultar existencias (80),71.7,True,1796685441.5997834
-10,4,O4 Consultar existencias (80),79.1,True,1796685441.6239188
-10,2,O2 Buscar producto por texto,26.3,True,1796685441.7382555
-10,3,O3 Abrir ficha de producto,45.3,True,1796685441.7796054
-10,9,O2 Buscar producto por texto,45.3,True,1796685441.8197677
-10,0,O5 Listar reglas de reabastecimiento,25.4,True,1796685441.8609707
-10,7,O5 Listar reglas de reabastecimiento,45.5,True,1796685441.886595
-10,6,O5 Listar reglas de reabastecimiento,22.7,True,1796685442.0341182
-10,5,O2 Buscar producto por texto,25.7,True,1796685442.0757449
-10,8,O5 Listar reglas de reabastecimiento,46.8,True,1796685442.0815918
-10,1,O3 Abrir ficha de producto,61.6,True,1796685442.0906832
-10,0,O1 Listar productos (80),34.6,True,1796685442.1737542
-10,3,O3 Abrir ficha de producto,66.6,True,1796685442.1658728
-10,4,O1 Listar productos (80),23.9,True,1796685442.237142
-10,2,O2 Buscar producto por texto,27.5,True,1796685442.3494463
-10,9,O1 Listar productos (80),27.3,True,1796685442.3823302
-10,1,O5 Listar reglas de reabastecimiento,35.3,True,1796685442.4057724
-10,7,O5 Listar reglas de reabastecimiento,37.6,True,1796685442.41877
-10,5,O2 Buscar producto por texto,34.1,True,1796685442.5273352
-10,3,O3 Abrir ficha de producto,79.5,True,1796685442.5012214
-10,6,O3 Abrir ficha de producto,48.6,True,1796685442.5580769
-10,8,O3 Abrir ficha de producto,50.9,True,1796685442.597106
-10,9,O1 Listar productos (80),58.0,True,1796685442.7360215
-10,4,O2 Buscar producto por texto,52.5,True,1796685442.765423
-10,7,O1 Listar productos (80),47.2,True,1796685442.7734637
-10,0,O1 Listar productos (80),61.9,True,1796685442.7909799
-10,3,O3 Abrir ficha de producto,113.7,True,1796685442.7868452
-10,2,O3 Abrir ficha de producto,95.3,True,1796685442.8360283
-10,5,O5 Listar reglas de reabastecimiento,70.5,True,1796685442.8644774
-10,8,O4 Consultar existencias (80),81.8,True,1796685442.8547351
-10,1,O2 Buscar producto por texto,21.5,True,1796685442.9764316
-10,6,O5 Listar reglas de reabastecimiento,42.4,True,1796685442.972939
-10,9,O1 Listar productos (80),27.8,True,1796685443.0323436
-10,5,O5 Listar reglas de reabastecimiento,52.3,True,1796685443.1508503
-10,0,O3 Abrir ficha de producto,55.1,True,1796685443.1798158
-10,4,O3 Abrir ficha de producto,56.9,True,1796685443.2428384
-10,8,O1 Listar productos (80),30.3,True,1796685443.299511
-10,3,O1 Listar productos (80),25.2,True,1796685443.3513808
-10,6,O3 Abrir ficha de producto,80.9,True,1796685443.386509
-10,2,O1 Listar productos (80),53.7,True,1796685443.4177327
-10,7,O3 Abrir ficha de producto,87.0,True,1796685443.4168267
-10,1,O3 Abrir ficha de producto,76.8,True,1796685443.4360428
-10,5,O2 Buscar producto por texto,26.9,True,1796685443.559458
-10,9,O3 Abrir ficha de producto,51.1,True,1796685443.5355546
-10,3,O1 Listar productos (80),50.6,True,1796685443.6904056
-10,8,O2 Buscar producto por texto,37.4,True,1796685443.7054222
-10,4,O2 Buscar producto por texto,28.2,True,1796685443.7942457
-10,2,O5 Listar reglas de reabastecimiento,33.2,True,1796685443.7995963
-10,0,O3 Abrir ficha de producto,51.5,True,1796685443.8144064
-10,1,O4 Consultar existencias (80),38.1,True,1796685443.9302328
-10,6,O3 Abrir ficha de producto,88.6,True,1796685443.9747994
-10,8,O4 Consultar existencias (80),100.2,True,1796685443.9904568
-10,5,O4 Consultar existencias (80),84.2,True,1796685444.0112672
-10,9,O2 Buscar producto por texto,45.3,True,1796685444.0757666
-10,7,O4 Consultar existencias (80),69.1,True,1796685444.0654178
-10,3,O5 Listar reglas de reabastecimiento,25.2,True,1796685444.1895576
-10,0,O5 Listar reglas de reabastecimiento,44.0,True,1796685444.187027
-10,4,O2 Buscar producto por texto,20.2,True,1796685444.2619658
-10,9,O1 Listar productos (80),28.7,True,1796685444.3332245
-10,5,O4 Consultar existencias (80),44.8,True,1796685444.369897
-10,2,O2 Buscar producto por texto,60.5,True,1796685444.4225562
-10,1,O4 Consultar existencias (80),83.4,True,1796685444.400541
-10,6,O3 Abrir ficha de producto,87.3,True,1796685444.414433
-10,0,O5 Listar reglas de reabastecimiento,44.3,True,1796685444.533429
-10,4,O1 Listar productos (80),40.3,True,1796685444.573787
-10,3,O5 Listar reglas de reabastecimiento,41.4,True,1796685444.5746188
-10,8,O3 Abrir ficha de producto,65.8,True,1796685444.60166
-10,7,O3 Abrir ficha de producto,64.3,True,1796685444.6219614
-10,9,O1 Listar productos (80),31.9,True,1796685444.6730766
-10,8,O1 Listar productos (80),27.7,True,1796685444.8906379
-10,1,O5 Listar reglas de reabastecimiento,26.6,True,1796685444.9227011
-10,5,O4 Consultar existencias (80),64.8,True,1796685444.998723
-10,9,O3 Abrir ficha de producto,77.0,True,1796685445.0037346
-10,6,O2 Buscar producto por texto,48.6,True,1796685445.0387886
-10,2,O5 Listar reglas de reabastecimiento,44.6,True,1796685445.0614703
-10,4,O3 Abrir ficha de producto,88.9,True,1796685445.0684206
-10,3,O5 Listar reglas de reabastecimiento,65.5,True,1796685445.1184201
-10,0,O4 Consultar existencias (80),77.9,True,1796685445.1063178
-10,7,O4 Consultar existencias (80),70.0,True,1796685445.1381342
-10,6,O4 Consultar existencias (80),74.7,True,1796685445.4379122
-10,7,O2 Buscar producto por texto,60.2,True,1796685445.472169
-10,1,O1 Listar productos (80),96.6,True,1796685445.4949744
-10,0,O5 Listar reglas de reabastecimiento,132.7,True,1796685445.5101557
-10,2,O4 Consultar existencias (80),200.0,True,1796685445.4903762
-10,8,O3 Abrir ficha de producto,192.4,True,1796685445.5073464
-10,5,O1 Listar productos (80),160.0,True,1796685445.5959609
-10,4,O1 Listar productos (80),129.6,True,1796685445.716674
-10,9,O3 Abrir ficha de producto,222.5,True,1796685445.6255438
-10,3,O3 Abrir ficha de producto,206.7,True,1796685445.6538706
-10,2,O1 Listar productos (80),30.2,True,1796685445.9465675
-10,6,O5 Listar reglas de reabastecimiento,43.0,True,1796685445.9944837
-10,0,O4 Consultar existencias (80),59.2,True,1796685445.9924378
-10,1,O5 Listar reglas de reabastecimiento,41.7,True,1796685446.0484965
-10,7,O2 Buscar producto por texto,38.2,True,1796685446.052336
-10,5,O2 Buscar producto por texto,48.8,True,1796685446.1703675
-10,3,O4 Consultar existencias (80),60.6,True,1796685446.183476
-10,8,O3 Abrir ficha de producto,66.6,True,1796685446.1959803
-10,9,O2 Buscar producto por texto,25.1,True,1796685446.326531
-10,7,O2 Buscar producto por texto,27.7,True,1796685446.3330686
-10,4,O3 Abrir ficha de producto,41.6,True,1796685446.3872664
-10,3,O2 Buscar producto por texto,55.7,True,1796685446.5694115
-10,2,O4 Consultar existencias (80),67.6,True,1796685446.559905
-10,0,O1 Listar productos (80),51.7,True,1796685446.577676
-10,6,O5 Listar reglas de reabastecimiento,28.4,True,1796685446.6236184
-10,5,O5 Listar reglas de reabastecimiento,30.5,True,1796685446.638754
-10,1,O2 Buscar producto por texto,50.5,True,1796685446.6765876
-10,7,O3 Abrir ficha de producto,71.2,True,1796685446.6795628
-10,8,O1 Listar productos (80),29.1,True,1796685446.7576635
-10,4,O5 Listar reglas de reabastecimiento,30.7,True,1796685446.772356
-10,9,O1 Listar productos (80),76.1,True,1796685446.9114668
-10,6,O3 Abrir ficha de producto,95.4,True,1796685446.9207048
-10,0,O1 Listar productos (80),47.6,True,1796685446.9730077
-10,7,O2 Buscar producto por texto,25.1,True,1796685447.0168526
-10,5,O1 Listar productos (80),46.1,True,1796685447.0763288
-10,1,O4 Consultar existencias (80),41.4,True,1796685447.1433809
-10,2,O1 Listar productos (80),24.7,True,1796685447.2043877
-10,4,O5 Listar reglas de reabastecimiento,24.1,True,1796685447.285286
-10,6,O3 Abrir ficha de producto,47.1,True,1796685447.3028922
-10,9,O3 Abrir ficha de producto,52.5,True,1796685447.33593
-10,2,O5 Listar reglas de reabastecimiento,35.6,True,1796685447.5827818
-10,4,O3 Abrir ficha de producto,51.7,True,1796685447.7690997
-20,1,O3 Abrir ficha de producto,228.6,True,1796685459.7249854
-20,13,O4 Consultar existencias (80),257.7,True,1796685459.7256486
-20,10,O4 Consultar existencias (80),267.2,True,1796685459.726414
-20,7,O1 Listar productos (80),275.1,True,1796685459.7251441
-20,0,O5 Listar reglas de reabastecimiento,362.0,True,1796685459.7247682
-20,2,O2 Buscar producto por texto,484.5,True,1796685459.726172
-20,11,O3 Abrir ficha de producto,542.2,True,1796685459.7267723
-20,14,O1 Listar productos (80),544.0,True,1796685459.7253637
-20,19,O5 Listar reglas de reabastecimiento,547.1,True,1796685459.7265334
-20,9,O3 Abrir ficha de producto,558.5,True,1796685459.7269027
-20,16,O1 Listar productos (80),568.3,True,1796685459.7255204
-20,18,O2 Buscar producto por texto,599.6,True,1796685459.7260478
-20,5,O3 Abrir ficha de producto,605.2,True,1796685459.7259223
-20,3,O4 Consultar existencias (80),605.6,True,1796685459.727021
-20,15,O3 Abrir ficha de producto,621.9,True,1796685459.7272599
-20,8,O5 Listar reglas de reabastecimiento,631.8,True,1796685459.7266543
-20,6,O4 Consultar existencias (80),634.8,True,1796685459.724565
-20,12,O3 Abrir ficha de producto,637.4,True,1796685459.7262917
-20,4,O3 Abrir ficha de producto,670.2,True,1796685459.725786
-20,17,O4 Consultar existencias (80),678.0,True,1796685459.72714
-20,1,O4 Consultar existencias (80),222.3,True,1796685460.2246988
-20,10,O4 Consultar existencias (80),163.5,True,1796685460.2841203
-20,0,O2 Buscar producto por texto,35.9,True,1796685460.4271238
-20,7,O4 Consultar existencias (80),67.7,True,1796685460.4770179
-20,13,O4 Consultar existencias (80),60.4,True,1796685460.507045
-20,19,O5 Listar reglas de reabastecimiento,58.4,True,1796685460.5594301
-20,18,O4 Consultar existencias (80),77.5,True,1796685460.5774584
-20,5,O5 Listar reglas de reabastecimiento,49.3,True,1796685460.6391544
-20,12,O4 Consultar existencias (80),93.2,True,1796685460.6224453
-20,15,O4 Consultar existencias (80),140.2,True,1796685460.677654
-20,17,O1 Listar productos (80),204.0,True,1796685460.7002852
-20,2,O1 Listar productos (80),179.4,True,1796685460.726378
-20,14,O4 Consultar existencias (80),226.2,True,1796685460.7068422
-20,10,O3 Abrir ficha de producto,325.5,True,1796685460.6980615
-20,16,O5 Listar reglas de reabastecimiento,292.0,True,1796685460.7577107
-20,6,O3 Abrir ficha de producto,319.2,True,1796685460.7380033
-20,9,O2 Buscar producto por texto,286.7,True,1796685460.7831979
-20,4,O5 Listar reglas de reabastecimiento,329.9,True,1796685460.8475802
-20,0,O3 Abrir ficha de producto,437.5,True,1796685460.7809634
-20,11,O3 Abrir ficha de producto,433.6,True,1796685460.802216
-20,7,O2 Buscar producto por texto,347.7,True,1796685460.906331
-20,1,O4 Consultar existencias (80),400.4,True,1796685460.8724444
-20,3,O4 Consultar existencias (80),439.9,True,1796685460.8677096
-20,8,O4 Consultar existencias (80),430.3,True,1796685460.8967178
-20,5,O2 Buscar producto por texto,308.9,True,1796685461.0302017
-20,13,O5 Listar reglas de reabastecimiento,327.3,True,1796685461.0550647
-20,19,O3 Abrir ficha de producto,450.2,True,1796685460.953002
-20,2,O2 Buscar producto por texto,302.3,True,1796685461.1217003
-20,12,O1 Listar productos (80),238.4,True,1796685461.2064898
-20,18,O3 Abrir ficha de producto,390.1,True,1796685461.0626473
-20,17,O2 Buscar producto por texto,216.4,True,1796685461.2412713
-20,15,O4 Consultar existencias (80),288.3,True,1796685461.250817
-20,6,O5 Listar reglas de reabastecimiento,183.3,True,1796685461.368419
-20,14,O1 Listar productos (80),163.1,True,1796685461.3892796
-20,9,O3 Abrir ficha de producto,252.0,True,1796685461.3021612
-20,10,O5 Listar reglas de reabastecimiento,202.1,True,1796685461.3547857
-20,11,O4 Consultar existencias (80),151.6,True,1796685461.4987178
-20,16,O1 Listar productos (80),138.3,True,1796685461.566502
-20,7,O3 Abrir ficha de producto,176.8,True,1796685461.5378327
-20,3,O3 Abrir ficha de producto,175.5,True,1796685461.5423691
-20,13,O2 Buscar producto por texto,105.2,True,1796685461.6363723
-20,4,O4 Consultar existencias (80),166.4,True,1796685461.5937805
-20,19,O4 Consultar existencias (80),175.7,True,1796685461.7119958
-20,5,O1 Listar productos (80),151.9,True,1796685461.7486691
-20,1,O5 Listar reglas de reabastecimiento,197.5,True,1796685461.7435946
-20,8,O3 Abrir ficha de producto,250.5,True,1796685461.695059
-20,12,O4 Consultar existencias (80),229.2,True,1796685461.7203302
-20,2,O1 Listar productos (80),168.0,True,1796685461.7922113
-20,0,O5 Listar reglas de reabastecimiento,174.8,True,1796685461.8123415
-20,14,O5 Listar reglas de reabastecimiento,142.1,True,1796685461.855614
-20,11,O3 Abrir ficha de producto,290.4,True,1796685461.8604398
-20,15,O4 Consultar existencias (80),277.3,True,1796685461.877584
-20,18,O4 Consultar existencias (80),210.6,True,1796685461.9472384
-20,7,O5 Listar reglas de reabastecimiento,180.9,True,1796685461.9945867
-20,6,O2 Buscar producto por texto,180.8,True,1796685461.995477
-20,16,O5 Listar reglas de reabastecimiento,209.3,True,1796685462.0074291
-20,3,O5 Listar reglas de reabastecimiento,197.5,True,1796685462.0280256
-20,9,O2 Buscar producto por texto,142.0,True,1796685462.107936
-20,10,O5 Listar reglas de reabastecimiento,165.8,True,1796685462.0934093
-20,13,O1 Listar productos (80),206.3,True,1796685462.0636456
-20,17,O4 Consultar existencias (80),223.5,True,1796685462.0535154
-20,0,O2 Buscar producto por texto,38.7,True,1796685462.2603955
-20,12,O3 Abrir ficha de producto,112.1,True,1796685462.2778616
-20,2,O4 Consultar existencias (80),102.9,True,1796685462.2973814
-20,4,O3 Abrir ficha de producto,145.4,True,1796685462.2872765
-20,19,O5 Listar reglas de reabastecimiento,99.9,True,1796685462.3351269
-20,11,O2 Buscar producto por texto,91.7,True,1796685462.3627007
-20,8,O2 Buscar producto por texto,87.4,True,1796685462.384801
-20,6,O2 Buscar producto por texto,50.4,True,1796685462.4277725
-20,5,O5 Listar reglas de reabastecimiento,65.8,True,1796685462.4427595
-20,15,O1 Listar productos (80),56.7,True,1796685462.4523942
-20,16,O2 Buscar producto por texto,36.1,True,1796685462.5021152
-20,14,O3 Abrir ficha de producto,83.4,True,1796685462.5019019
-20,1,O2 Buscar producto por texto,54.1,True,1796685462.5315292
-20,18,O3 Abrir ficha de producto,84.6,True,1796685462.5305288
-20,19,O2 Buscar producto por texto,34.0,True,1796685462.688433
-20,0,O5 Listar reglas de reabastecimiento,69.7,True,1796685462.7127771
-20,13,O4 Consultar existencias (80),109.9,True,1796685462.6946604
-20,7,O4 Consultar existencias (80),136.2,True,1796685462.7186143
-20,10,O1 Listar productos (80),156.5,True,1796685462.746449
-20,5,O2 Buscar producto por texto,164.8,True,1796685462.7647324
-20,9,O3 Abrir ficha de producto,207.1,True,1796685462.7608814
-20,3,O5 Listar reglas de reabastecimiento,197.9,True,1796685462.7709265
-20,17,O2 Buscar producto por texto,201.9,True,1796685462.814044
-20,6,O5 Listar reglas de reabastecimiento,232.3,True,1796685462.7911663
-20,14,O5 Listar reglas de reabastecimiento,256.2,True,1796685462.8604512
-20,1,O4 Consultar existencias (80),326.6,True,1796685462.8079917
-20,12,O3 Abrir ficha de producto,329.0,True,1796685462.834004
-20,2,O1 Listar productos (80),296.0,True,1796685462.8833494
-20,16,O1 Listar productos (80),281.2,True,1796685462.9220362
-20,18,O4 Consultar existencias (80),370.6,True,1796685462.8898356
-20,4,O3 Abrir ficha de producto,422.9,True,1796685462.9247224
-20,13,O2 Buscar producto por texto,322.9,True,1796685463.0422478
-20,8,O1 Listar productos (80),353.3,True,1796685463.0191748
-20,15,O1 Listar productos (80),304.9,True,1796685463.0952628
-20,11,O3 Abrir ficha de producto,427.7,True,1796685462.9758358
-20,0,O2 Buscar producto por texto,290.4,True,1796685463.1292088
-20,10,O4 Consultar existencias (80),369.1,True,1796685463.1066742
-20,7,O4 Consultar existencias (80),372.8,True,1796685463.1137915
-20,19,O4 Consultar existencias (80),250.0,True,1796685463.2880926
-20,5,O2 Buscar producto por texto,227.0,True,1796685463.3647964
-20,1,O2 Buscar producto por texto,199.9,True,1796685463.4324896
-20,6,O4 Consultar existencias (80),363.6,True,1796685463.2896576
-20,9,O2 Buscar producto por texto,206.5,True,1796685463.4504328
-20,14,O4 Consultar existencias (80),269.8,True,1796685463.397193
-20,17,O3 Abrir ficha de producto,322.2,True,1796685463.3480206
-20,3,O5 Listar reglas de reabastecimiento,176.2,True,1796685463.4946148
-20,16,O1 Listar productos (80),150.7,True,1796685463.553211
-20,2,O2 Buscar producto por texto,133.5,True,1796685463.578517
-20,12,O4 Consultar existencias (80),154.3,True,1796685463.6281939
-20,18,O3 Abrir ficha de producto,166.2,True,1796685463.67585
-20,4,O5 Listar reglas de reabastecimiento,113.6,True,1796685463.7319963
-20,7,O1 Listar productos (80),126.9,True,1796685463.7191467
-20,10,O4 Consultar existencias (80),144.3,True,1796685463.7235713
-20,8,O3 Abrir ficha de producto,192.7,True,1796685463.8252156
-20,0,O3 Abrir ficha de producto,212.6,True,1796685463.813109
-20,11,O4 Consultar existencias (80),222.3,True,1796685463.8277462
-20,5,O3 Abrir ficha de producto,233.2,True,1796685463.8740082
-20,13,O5 Listar reglas de reabastecimiento,211.4,True,1796685463.953328
-20,15,O5 Listar reglas de reabastecimiento,194.1,True,1796685463.9754121
-20,1,O4 Consultar existencias (80),276.5,True,1796685463.9085028
-20,14,O4 Consultar existencias (80),308.6,True,1796685463.8801155
-20,19,O1 Listar productos (80),219.2,True,1796685464.0144856
-20,16,O5 Listar reglas de reabastecimiento,230.4,True,1796685464.020018
-20,2,O1 Listar productos (80),237.1,True,1796685464.0589106
-20,7,O4 Consultar existencias (80),261.4,True,1796685464.1051762
-20,3,O5 Listar reglas de reabastecimiento,247.2,True,1796685464.1306703
-20,10,O5 Listar reglas de reabastecimiento,229.1,True,1796685464.1578774
-20,4,O4 Consultar existencias (80),311.1,True,1796685464.0890186
-20,17,O5 Listar reglas de reabastecimiento,194.9,True,1796685464.2593641
-20,12,O3 Abrir ficha de producto,288.1,True,1796685464.1676257
-20,11,O5 Listar reglas de reabastecimiento,172.9,True,1796685464.3530073
-20,6,O4 Consultar existencias (80),313.3,True,1796685464.2343426
-20,9,O4 Consultar existencias (80),339.3,True,1796685464.2507718
-20,0,O4 Consultar existencias (80),260.7,True,1796685464.3571167
-20,1,O1 Listar productos (80),211.8,True,1796685464.4187987
-20,5,O5 Listar reglas de reabastecimiento,221.2,True,1796685464.446236
-20,18,O2 Buscar producto por texto,248.8,True,1796685464.4365504
-20,15,O1 Listar productos (80),220.2,True,1796685464.4887562
-20,14,O4 Consultar existencias (80),318.7,True,1796685464.4066699
-20,8,O1 Listar productos (80),218.8,True,1796685464.591302
-20,4,O3 Abrir ficha de producto,229.4,True,1796685464.6122718
-20,19,O2 Buscar producto por texto,221.5,True,1796685464.6458478
-20,12,O3 Abrir ficha de producto,270.2,True,1796685464.6633213
-20,3,O4 Consultar existencias (80),300.5,True,1796685464.6403766
-20,10,O5 Listar reglas de reabastecimiento,241.9,True,1796685464.7155094
-20,16,O4 Consultar existencias (80),327.4,True,1796685464.6767004
-20,7,O1 Listar productos (80),235.1,True,1796685464.7839227
-20,2,O1 Listar productos (80),167.4,True,1796685464.8806603
-20,6,O4 Consultar existencias (80),279.9,True,1796685464.7768383
-20,13,O3 Abrir ficha de producto,317.6,True,1796685464.7441325
-20,9,O5 Listar reglas de reabastecimiento,111.4,True,1796685465.0322733
-20,11,O1 Listar productos (80),138.3,True,1796685465.0262048
-20,1,O4 Consultar existencias (80),239.2,True,1796685464.9550307
-20,15,O5 Listar reglas de reabastecimiento,147.6,True,1796685465.070122
-20,17,O4 Consultar existencias (80),230.4,True,1796685464.998845
-20,18,O5 Listar reglas de reabastecimiento,146.3,True,1796685465.162401
-20,8,O5 Listar reglas de reabastecimiento,154.2,True,1796685465.2068453
-20,0,O3 Abrir ficha de producto,270.2,True,1796685465.1063044
-20,5,O4 Consultar existencias (80),237.9,True,1796685465.1551595
-20,19,O5 Listar reglas de reabastecimiento,170.1,True,1796685465.2433147
-20,4,O2 Buscar producto por texto,198.1,True,1796685465.2802377
-20,6,O5 Listar reglas de reabastecimiento,182.0,True,1796685465.314394
-20,14,O3 Abrir ficha de producto,233.0,True,1796685465.2712612
-20,12,O1 Listar productos (80),379.8,True,1796685465.369653
-20,10,O1 Listar productos (80),459.8,True,1796685465.3705723
-20,13,O2 Buscar producto por texto,473.2,True,1796685465.359077
-20,3,O2 Buscar producto por texto,461.8,True,1796685465.3792164
-20,7,O4 Consultar existencias (80),480.5,True,1796685465.3738635
-20,11,O4 Consultar existencias (80),490.9,True,1796685465.3758852
-20,2,O2 Buscar producto por texto,451.9,True,1796685465.435039
-20,9,O5 Listar reglas de reabastecimiento,444.4,True,1796685465.4512014
-20,15,O3 Abrir ficha de producto,471.0,True,1796685465.484948
-20,16,O1 Listar productos (80),407.6,True,1796685465.5838523
-20,1,O2 Buscar producto por texto,406.0,True,1796685465.6364968
-20,6,O5 Listar reglas de reabastecimiento,368.0,True,1796685465.7307367
-20,17,O5 Listar reglas de reabastecimiento,457.7,True,1796685465.6425683
-20,5,O1 Listar productos (80),434.3,True,1796685465.6734014
-20,18,O1 Listar productos (80),378.1,True,1796685465.743933
-20,19,O4 Consultar existencias (80),406.5,True,1796685465.7195864
-20,4,O5 Listar reglas de reabastecimiento,379.0,True,1796685465.7855685
-20,0,O2 Buscar producto por texto,233.5,True,1796685465.9674225
-20,8,O3 Abrir ficha de producto,468.8,True,1796685465.7454212
-20,13,O1 Listar productos (80),167.4,True,1796685466.0470557
-20,14,O4 Consultar existencias (80),445.1,True,1796685465.7721498
-20,11,O5 Listar reglas de reabastecimiento,85.8,True,1796685466.144056
-20,15,O2 Buscar producto por texto,39.3,True,1796685466.2728667
-20,10,O5 Listar reglas de reabastecimiento,48.3,True,1796685466.2835946
-20,9,O4 Consultar existencias (80),70.6,True,1796685466.2892072
-20,12,O1 Listar productos (80),49.4,True,1796685466.3348744
-20,1,O4 Consultar existencias (80),119.7,True,1796685466.3547316
-20,2,O4 Consultar existencias (80),134.6,True,1796685466.3479233
-20,7,O5 Listar reglas de reabastecimiento,103.9,True,1796685466.399158
-20,3,O2 Buscar producto por texto,139.7,True,1796685466.4140494
-20,18,O2 Buscar producto por texto,127.9,True,1796685466.4267657
-20,6,O2 Buscar producto por texto,151.5,True,1796685466.4153435
-20,4,O2 Buscar producto por texto,143.4,True,1796685466.432329
-20,16,O5 Listar reglas de reabastecimiento,144.8,True,1796685466.4531593
-20,13,O2 Buscar producto por texto,103.4,True,1796685466.5108595
-20,5,O4 Consultar existencias (80),171.9,True,1796685466.4974966
-20,17,O1 Listar productos (80),130.0,True,1796685466.559374
-20,10,O2 Buscar producto por texto,93.2,True,1796685466.629866
-20,8,O2 Buscar producto por texto,164.7,True,1796685466.6484275
-20,11,O4 Consultar existencias (80),200.6,True,1796685466.647045
-20,19,O5 Listar reglas de reabastecimiento,177.1,True,1796685466.681848
-20,15,O1 Listar productos (80),190.4,True,1796685466.6983304
-20,0,O3 Abrir ficha de producto,262.6,True,1796685466.6557481
-20,14,O1 Listar productos (80),190.3,True,1796685466.7464468
-20,18,O5 Listar reglas de reabastecimiento,216.1,True,1796685466.7630346
-20,4,O1 Listar productos (80),256.4,True,1796685466.828226
-20,1,O4 Consultar existencias (80),337.0,True,1796685466.7555459
-20,12,O4 Consultar existencias (80),336.1,True,1796685466.7618742
-20,7,O3 Abrir ficha de producto,337.7,True,1796685466.8154588
-20,9,O3 Abrir ficha de producto,385.3,True,1796685466.7831147
-20,17,O2 Buscar producto por texto,233.6,True,1796685466.9377027
-20,3,O5 Listar reglas de reabastecimiento,284.9,True,1796685466.9419217
-20,2,O5 Listar reglas de reabastecimiento,257.4,True,1796685466.98626
-20,6,O2 Buscar producto por texto,181.0,True,1796685467.0669193
-20,5,O3 Abrir ficha de producto,312.3,True,1796685466.940939
-20,13,O2 Buscar producto por texto,152.9,True,1796685467.1601872
-20,8,O2 Buscar producto por texto,119.2,True,1796685467.218835
-20,16,O2 Buscar producto por texto,177.9,True,1796685467.1749778
-20,0,O4 Consultar existencias (80),167.1,True,1796685467.2142987
-20,10,O1 Listar productos (80),149.7,True,1796685467.2506063
-20,19,O5 Listar reglas de reabastecimiento,135.3,True,1796685467.2960124
-20,14,O1 Listar productos (80),177.5,True,1796685467.2887414
-20,15,O1 Listar productos (80),150.2,True,1796685467.3511596
-20,4,O1 Listar productos (80),140.4,True,1796685467.4082646
-20,18,O1 Listar productos (80),133.0,True,1796685467.4502308
-20,11,O3 Abrir ficha de producto,247.4,True,1796685467.3456516
-20,1,O4 Consultar existencias (80),201.3,True,1796685467.506887
-20,5,O3 Abrir ficha de producto,263.9,True,1796685467.480811
-20,7,O4 Consultar existencias (80),272.7,True,1796685467.4909468
-20,17,O3 Abrir ficha de producto,279.9,True,1796685467.6080253
-20,8,O3 Abrir ficha de producto,320.5,True,1796685467.597731
-20,2,O4 Consultar existencias (80),280.8,True,1796685467.645637
-20,9,O5 Listar reglas de reabastecimiento,494.0,True,1796685467.654682
-20,14,O2 Buscar producto por texto,532.8,True,1796685467.7062445
-20,10,O4 Consultar existencias (80),578.5,True,1796685467.661627
-20,16,O2 Buscar producto por texto,542.1,True,1796685467.73105
-20,12,O3 Abrir ficha de producto,590.3,True,1796685467.6884866
-20,3,O4 Consultar existencias (80),619.5,True,1796685467.6702812
-20,6,O5 Listar reglas de reabastecimiento,588.4,True,1796685467.7141836
-20,13,O1 Listar productos (80),582.5,True,1796685467.7248695
-20,0,O3 Abrir ficha de producto,625.6,True,1796685467.7010944
-20,19,O4 Consultar existencias (80),616.9,True,1796685467.809693
-20,1,O1 Listar productos (80),527.0,True,1796685467.9494946
-20,18,O2 Buscar producto por texto,518.1,True,1796685467.9599795
-20,5,O5 Listar reglas de reabastecimiento,467.7,True,1796685468.0304756
-20,15,O2 Buscar producto por texto,475.5,True,1796685468.026499
-20,11,O4 Consultar existencias (80),540.6,True,1796685467.9714642
-20,2,O5 Listar reglas de reabastecimiento,291.8,True,1796685468.2576787
-20,7,O5 Listar reglas de reabastecimiento,305.5,True,1796685468.2443335
-20,17,O4 Consultar existencias (80),411.9,True,1796685468.1783206
-20,8,O1 Listar productos (80),195.9,True,1796685468.3958783
-20,4,O3 Abrir ficha de producto,463.7,True,1796685468.1312916
-20,14,O4 Consultar existencias (80),134.2,True,1796685468.522865
-20,13,O5 Listar reglas de reabastecimiento,71.4,True,1796685468.6057143
-20,3,O5 Listar reglas de reabastecimiento,80.3,True,1796685468.6302583
-20,9,O3 Abrir ficha de producto,126.4,True,1796685468.607306
-20,0,O5 Listar reglas de reabastecimiento,39.8,True,1796685468.73103
-20,12,O5 Listar reglas de reabastecimiento,45.6,True,1796685468.756887
-20,11,O3 Abrir ficha de producto,77.9,True,1796685468.7629964
-20,18,O5 Listar reglas de reabastecimiento,43.6,True,1796685468.7988112
-20,16,O4 Consultar existencias (80),49.7,True,1796685468.8622572
-20,6,O5 Listar reglas de reabastecimiento,55.0,True,1796685468.8721728
-20,19,O4 Consultar existencias (80),52.6,True,1796685468.9218245
-20,15,O4 Consultar existencias (80),48.9,True,1796685468.9708512
-20,2,O3 Abrir ficha de producto,61.1,True,1796685469.0045533
-20,17,O2 Buscar producto por texto,31.0,True,1796685469.0369422
-20,8,O1 Listar productos (80),29.3,True,1796685469.088325
-20,4,O1 Listar productos (80),30.5,True,1796685469.115563
-20,16,O5 Listar reglas de reabastecimiento,27.7,True,1796685469.2008836
-20,12,O4 Consultar existencias (80),47.5,True,1796685469.2053742
-20,9,O4 Consultar existencias (80),39.4,True,1796685469.2866554
-20,3,O5 Listar reglas de reabastecimiento,43.9,True,1796685469.3050263
-20,17,O1 Listar productos (80),35.5,True,1796685469.4198945
-20,8,O1 Listar productos (80),43.7,True,1796685469.4133856
-20,3,O4 Consultar existencias (80),51.9,True,1796685469.5619652
-20,9,O5 Listar reglas de reabastecimiento,30.7,True,1796685469.6026344
+1,0,O1 Listar productos (80),25.1,True,1796774115.9365568
+1,0,O5 Listar reglas de reabastecimiento,65.8,True,1796774116.2906291
+1,0,O1 Listar productos (80),46.2,True,1796774116.8158538
+1,0,O5 Listar reglas de reabastecimiento,23.9,True,1796774117.4163237
+1,0,O4 Consultar existencias (80),66.1,True,1796774117.8895297
+1,0,O5 Listar reglas de reabastecimiento,18.4,True,1796774118.4699514
+1,0,O4 Consultar existencias (80),66.4,True,1796774119.025678
+1,0,O5 Listar reglas de reabastecimiento,33.9,True,1796774119.5933325
+1,0,O1 Listar productos (80),66.8,True,1796774120.004055
+1,0,O1 Listar productos (80),57.9,True,1796774120.5175803
+1,0,O1 Listar productos (80),63.4,True,1796774120.8924692
+1,0,O4 Consultar existencias (80),66.6,True,1796774121.336308
+1,0,O2 Buscar producto por texto,27.5,True,1796774121.875823
+1,0,O3 Abrir ficha de producto,55.0,True,1796774122.2623968
+1,0,O3 Abrir ficha de producto,57.3,True,1796774122.9097059
+5,4,O5 Listar reglas de reabastecimiento,68.5,True,1796774129.6904132
+5,3,O1 Listar productos (80),98.1,True,1796774129.6990354
+5,0,O1 Listar productos (80),104.6,True,1796774129.6954958
+5,2,O5 Listar reglas de reabastecimiento,103.1,True,1796774129.703758
+5,1,O3 Abrir ficha de producto,118.8,True,1796774129.6959667
+5,0,O3 Abrir ficha de producto,70.0,True,1796774130.0578945
+5,3,O1 Listar productos (80),24.3,True,1796774130.1131997
+5,4,O4 Consultar existencias (80),31.5,True,1796774130.1745057
+5,2,O4 Consultar existencias (80),37.7,True,1796774130.2650409
+5,1,O5 Listar reglas de reabastecimiento,20.9,True,1796774130.3017578
+5,3,O4 Consultar existencias (80),38.0,True,1796774130.4859076
+5,4,O5 Listar reglas de reabastecimiento,25.5,True,1796774130.5755653
+5,0,O4 Consultar existencias (80),32.3,True,1796774130.6676085
+5,2,O3 Abrir ficha de producto,36.7,True,1796774130.7253125
+5,1,O5 Listar reglas de reabastecimiento,33.5,True,1796774130.8698785
+5,3,O4 Consultar existencias (80),36.1,True,1796774130.927261
+5,4,O1 Listar productos (80),45.4,True,1796774131.1515272
+5,0,O2 Buscar producto por texto,21.3,True,1796774131.2678325
+5,2,O5 Listar reglas de reabastecimiento,25.0,True,1796774131.3000116
+5,3,O1 Listar productos (80),46.7,True,1796774131.3691337
+5,1,O4 Consultar existencias (80),32.7,True,1796774131.4741995
+5,4,O4 Consultar existencias (80),51.2,True,1796774131.6279309
+5,0,O1 Listar productos (80),39.5,True,1796774131.816785
+5,2,O4 Consultar existencias (80),50.0,True,1796774131.8804314
+5,3,O5 Listar reglas de reabastecimiento,37.3,True,1796774131.9038997
+5,1,O4 Consultar existencias (80),53.6,True,1796774131.8963592
+5,2,O5 Listar reglas de reabastecimiento,28.1,True,1796774132.2315898
+5,4,O5 Listar reglas de reabastecimiento,29.6,True,1796774132.233674
+5,3,O4 Consultar existencias (80),49.4,True,1796774132.3024862
+5,0,O4 Consultar existencias (80),47.6,True,1796774132.307968
+5,1,O1 Listar productos (80),71.1,True,1796774132.5501156
+5,3,O5 Listar reglas de reabastecimiento,34.9,True,1796774132.6339555
+5,2,O5 Listar reglas de reabastecimiento,29.0,True,1796774132.7393827
+5,4,O3 Abrir ficha de producto,36.7,True,1796774132.785765
+5,1,O3 Abrir ficha de producto,34.8,True,1796774132.8368285
+5,0,O4 Consultar existencias (80),28.5,True,1796774132.889536
+5,3,O4 Consultar existencias (80),34.2,True,1796774133.253574
+5,0,O5 Listar reglas de reabastecimiento,18.4,True,1796774133.3230114
+5,2,O1 Listar productos (80),22.7,True,1796774133.3395357
+5,1,O3 Abrir ficha de producto,37.8,True,1796774133.3490355
+5,4,O4 Consultar existencias (80),30.3,True,1796774133.3916183
+5,2,O5 Listar reglas de reabastecimiento,45.8,True,1796774133.7459788
+5,3,O2 Buscar producto por texto,28.2,True,1796774133.8116689
+5,0,O4 Consultar existencias (80),57.8,True,1796774133.8747644
+5,4,O1 Listar productos (80),37.4,True,1796774133.89866
+5,1,O3 Abrir ficha de producto,45.8,True,1796774133.9118612
+5,2,O4 Consultar existencias (80),79.3,True,1796774134.0961618
+5,1,O1 Listar productos (80),23.9,True,1796774134.2361526
+5,4,O4 Consultar existencias (80),30.5,True,1796774134.2853043
+5,3,O1 Listar productos (80),58.6,True,1796774134.4274986
+5,2,O5 Listar reglas de reabastecimiento,68.1,True,1796774134.4351444
+5,0,O2 Buscar producto por texto,32.8,True,1796774134.4947717
+5,1,O1 Listar productos (80),33.5,True,1796774134.497853
+5,4,O3 Abrir ficha de producto,64.9,True,1796774134.7490234
+5,2,O3 Abrir ficha de producto,32.0,True,1796774134.9524567
+5,3,O5 Listar reglas de reabastecimiento,17.7,True,1796774135.0048406
+5,0,O4 Consultar existencias (80),64.1,True,1796774135.0300834
+5,4,O2 Buscar producto por texto,25.8,True,1796774135.0764415
+5,1,O2 Buscar producto por texto,20.7,True,1796774135.1149633
+5,2,O5 Listar reglas de reabastecimiento,52.6,True,1796774135.4505794
+5,4,O3 Abrir ficha de producto,57.4,True,1796774135.4921553
+5,0,O2 Buscar producto por texto,37.6,True,1796774135.5131152
+5,3,O2 Buscar producto por texto,26.6,True,1796774135.5310323
+5,1,O4 Consultar existencias (80),98.2,True,1796774135.7193608
+5,2,O4 Consultar existencias (80),90.9,True,1796774135.7376914
+5,3,O2 Buscar producto por texto,32.5,True,1796774135.8806024
+5,4,O1 Listar productos (80),24.2,True,1796774136.0635881
+5,0,O1 Listar productos (80),24.0,True,1796774136.1170647
+5,3,O3 Abrir ficha de producto,66.9,True,1796774136.2640953
+5,2,O3 Abrir ficha de producto,98.7,True,1796774136.237658
+5,1,O1 Listar productos (80),27.3,True,1796774136.342268
+5,0,O5 Listar reglas de reabastecimiento,28.7,True,1796774136.3630269
+5,4,O4 Consultar existencias (80),40.8,True,1796774136.444229
+5,1,O1 Listar productos (80),21.1,True,1796774136.760622
+5,0,O4 Consultar existencias (80),33.9,True,1796774136.8652709
+10,6,O3 Abrir ficha de producto,116.5,True,1796774144.426088
+10,3,O2 Buscar producto por texto,120.7,True,1796774144.4248621
+10,8,O5 Listar reglas de reabastecimiento,161.3,True,1796774144.4244022
+10,1,O2 Buscar producto por texto,164.7,True,1796774144.4233027
+10,7,O5 Listar reglas de reabastecimiento,167.2,True,1796774144.4257107
+10,0,O2 Buscar producto por texto,179.6,True,1796774144.4236715
+10,5,O5 Listar reglas de reabastecimiento,185.7,True,1796774144.4268825
+10,9,O5 Listar reglas de reabastecimiento,200.1,True,1796774144.424077
+10,2,O4 Consultar existencias (80),201.1,True,1796774144.4253318
+10,4,O4 Consultar existencias (80),210.2,True,1796774144.4264772
+10,1,O2 Buscar producto por texto,31.5,True,1796774144.8026273
+10,6,O1 Listar productos (80),31.3,True,1796774144.8364398
+10,2,O2 Buscar producto por texto,37.4,True,1796774144.846653
+10,0,O2 Buscar producto por texto,20.5,True,1796774144.8731997
+10,8,O2 Buscar producto por texto,15.1,True,1796774145.0049658
+10,3,O2 Buscar producto por texto,18.4,True,1796774145.0303886
+10,7,O4 Consultar existencias (80),44.1,True,1796774145.0522654
+10,5,O5 Listar reglas de reabastecimiento,28.9,True,1796774145.072642
+10,9,O2 Buscar producto por texto,41.6,True,1796774145.197162
+10,4,O3 Abrir ficha de producto,82.6,True,1796774145.1843262
+10,1,O3 Abrir ficha de producto,59.0,True,1796774145.2285614
+10,8,O4 Consultar existencias (80),34.2,True,1796774145.2844884
+10,0,O2 Buscar producto por texto,21.3,True,1796774145.3006306
+10,6,O1 Listar productos (80),21.5,True,1796774145.3273392
+10,5,O5 Listar reglas de reabastecimiento,26.0,True,1796774145.333323
+10,2,O1 Listar productos (80),21.3,True,1796774145.3988695
+10,3,O2 Buscar producto por texto,22.2,True,1796774145.405383
+10,7,O4 Consultar existencias (80),29.3,True,1796774145.4632938
+10,9,O4 Consultar existencias (80),30.0,True,1796774145.5089324
+10,1,O2 Buscar producto por texto,30.5,True,1796774145.6033647
+10,4,O2 Buscar producto por texto,24.9,True,1796774145.6528132
+10,8,O3 Abrir ficha de producto,37.6,True,1796774145.6498427
+10,2,O5 Listar reglas de reabastecimiento,40.2,True,1796774145.7134295
+10,0,O2 Buscar producto por texto,39.5,True,1796774145.7149851
+10,6,O5 Listar reglas de reabastecimiento,19.9,True,1796774145.8684394
+10,5,O5 Listar reglas de reabastecimiento,21.0,True,1796774145.8784125
+10,7,O5 Listar reglas de reabastecimiento,50.4,True,1796774145.9519145
+10,9,O3 Abrir ficha de producto,78.3,True,1796774145.958344
+10,2,O5 Listar reglas de reabastecimiento,46.7,True,1796774145.9979756
+10,4,O1 Listar productos (80),49.0,True,1796774146.0190609
+10,3,O3 Abrir ficha de producto,68.1,True,1796774146.0092266
+10,8,O2 Buscar producto por texto,34.7,True,1796774146.162538
+10,1,O1 Listar productos (80),23.7,True,1796774146.2189705
+10,0,O5 Listar reglas de reabastecimiento,21.4,True,1796774146.2414231
+10,7,O5 Listar reglas de reabastecimiento,19.7,True,1796774146.2558293
+10,5,O2 Buscar producto por texto,29.2,True,1796774146.327705
+10,2,O3 Abrir ficha de producto,46.4,True,1796774146.31347
+10,6,O4 Consultar existencias (80),40.7,True,1796774146.3809955
+10,4,O3 Abrir ficha de producto,47.6,True,1796774146.5426338
+10,3,O1 Listar productos (80),56.8,True,1796774146.5813
+10,1,O4 Consultar existencias (80),112.8,True,1796774146.5687995
+10,7,O1 Listar productos (80),94.1,True,1796774146.5925303
+10,2,O1 Listar productos (80),102.3,True,1796774146.5853338
+10,9,O3 Abrir ficha de producto,101.0,True,1796774146.6198733
+10,5,O5 Listar reglas de reabastecimiento,68.4,True,1796774146.6615348
+10,8,O5 Listar reglas de reabastecimiento,76.2,True,1796774146.6560745
+10,0,O1 Listar productos (80),30.1,True,1796774146.798151
+10,4,O3 Abrir ficha de producto,66.3,True,1796774146.82906
+10,3,O5 Listar reglas de reabastecimiento,27.9,True,1796774146.888545
+10,6,O1 Listar productos (80),24.1,True,1796774146.969424
+10,2,O5 Listar reglas de reabastecimiento,19.6,True,1796774147.0141857
+10,9,O3 Abrir ficha de producto,58.4,True,1796774147.1035964
+10,4,O1 Listar productos (80),38.7,True,1796774147.1820247
+10,5,O3 Abrir ficha de producto,99.8,True,1796774147.1804824
+10,8,O4 Consultar existencias (80),77.8,True,1796774147.2182937
+10,3,O1 Listar productos (80),62.5,True,1796774147.3022146
+10,7,O3 Abrir ficha de producto,137.4,True,1796774147.2309325
+10,1,O3 Abrir ficha de producto,90.6,True,1796774147.2778707
+10,0,O1 Listar productos (80),21.2,True,1796774147.3990912
+10,6,O3 Abrir ficha de producto,30.9,True,1796774147.4688926
+10,2,O1 Listar productos (80),33.1,True,1796774147.5070002
+10,9,O1 Listar productos (80),46.5,True,1796774147.5182157
+10,5,O1 Listar productos (80),20.4,True,1796774147.5965939
+10,3,O3 Abrir ficha de producto,30.3,True,1796774147.6842384
+10,7,O3 Abrir ficha de producto,30.7,True,1796774147.7351637
+10,4,O5 Listar reglas de reabastecimiento,21.7,True,1796774147.772558
+10,6,O2 Buscar producto por texto,21.4,True,1796774147.7791336
+10,1,O2 Buscar producto por texto,24.0,True,1796774147.8030682
+10,9,O2 Buscar producto por texto,27.2,True,1796774147.8146887
+10,2,O4 Consultar existencias (80),45.4,True,1796774147.8056977
+10,0,O2 Buscar producto por texto,23.8,True,1796774147.8377187
+10,5,O5 Listar reglas de reabastecimiento,20.1,True,1796774147.8678353
+10,8,O4 Consultar existencias (80),32.9,True,1796774147.8797452
+10,7,O2 Buscar producto por texto,15.6,True,1796774147.9782412
+10,4,O3 Abrir ficha de producto,59.7,True,1796774148.1368358
+10,3,O5 Listar reglas de reabastecimiento,62.5,True,1796774148.1536655
+10,6,O4 Consultar existencias (80),63.6,True,1796774148.1546814
+10,7,O3 Abrir ficha de producto,43.3,True,1796774148.203409
+10,9,O2 Buscar producto por texto,13.9,True,1796774148.2594664
+10,2,O5 Listar reglas de reabastecimiento,17.9,True,1796774148.3166962
+10,1,O3 Abrir ficha de producto,30.6,True,1796774148.3377113
+10,0,O1 Listar productos (80),42.3,True,1796774148.4360516
+10,8,O3 Abrir ficha de producto,54.2,True,1796774148.4280567
+10,5,O1 Listar productos (80),44.4,True,1796774148.444196
+10,3,O2 Buscar producto por texto,30.5,True,1796774148.4722524
+10,7,O5 Listar reglas de reabastecimiento,25.4,True,1796774148.4828773
+10,4,O4 Consultar existencias (80),54.3,True,1796774148.5641131
+10,6,O3 Abrir ficha de producto,46.6,True,1796774148.6697154
+10,9,O2 Buscar producto por texto,21.9,True,1796774148.6955292
+10,1,O2 Buscar producto por texto,15.5,True,1796774148.8221452
+10,2,O4 Consultar existencias (80),42.3,True,1796774148.863118
+10,0,O4 Consultar existencias (80),41.9,True,1796774148.8673642
+10,9,O5 Listar reglas de reabastecimiento,23.2,True,1796774149.0286038
+10,5,O3 Abrir ficha de producto,74.5,True,1796774149.034234
+10,7,O2 Buscar producto por texto,75.7,True,1796774149.0729494
+10,8,O4 Consultar existencias (80),83.4,True,1796774149.0705678
+10,4,O1 Listar productos (80),58.9,True,1796774149.1021593
+10,3,O4 Consultar existencias (80),97.8,True,1796774149.0742848
+10,6,O5 Listar reglas de reabastecimiento,35.1,True,1796774149.141597
+10,1,O3 Abrir ficha de producto,36.6,True,1796774149.18802
+10,0,O1 Listar productos (80),19.7,True,1796774149.2999277
+10,2,O1 Listar productos (80),26.1,True,1796774149.32646
+10,9,O5 Listar reglas de reabastecimiento,28.8,True,1796774149.3274357
+10,3,O5 Listar reglas de reabastecimiento,22.3,True,1796774149.4072807
+10,1,O1 Listar productos (80),23.4,True,1796774149.4801025
+10,6,O4 Consultar existencias (80),41.5,True,1796774149.5260198
+10,4,O5 Listar reglas de reabastecimiento,30.0,True,1796774149.617721
+10,7,O2 Buscar producto por texto,36.7,True,1796774149.6303098
+10,2,O5 Listar reglas de reabastecimiento,45.1,True,1796774149.6402743
+10,8,O4 Consultar existencias (80),48.4,True,1796774149.672793
+10,5,O3 Abrir ficha de producto,44.7,True,1796774149.689548
+10,3,O2 Buscar producto por texto,16.4,True,1796774149.7529018
+10,4,O3 Abrir ficha de producto,68.7,True,1796774149.890426
+10,9,O3 Abrir ficha de producto,92.4,True,1796774149.8959641
+10,7,O3 Abrir ficha de producto,88.1,True,1796774149.9239328
+10,0,O5 Listar reglas de reabastecimiento,92.7,True,1796774149.919942
+10,6,O4 Consultar existencias (80),70.1,True,1796774149.984039
+10,2,O5 Listar reglas de reabastecimiento,39.8,True,1796774150.0193708
+10,3,O4 Consultar existencias (80),71.7,True,1796774150.0347772
+10,8,O4 Consultar existencias (80),62.1,True,1796774150.045924
+10,1,O5 Listar reglas de reabastecimiento,30.7,True,1796774150.087044
+10,0,O5 Listar reglas de reabastecimiento,23.1,True,1796774150.2167118
+10,5,O2 Buscar producto por texto,25.0,True,1796774150.2293491
+10,9,O5 Listar reglas de reabastecimiento,22.5,True,1796774150.2642748
+10,4,O1 Listar productos (80),24.9,True,1796774150.302514
+10,3,O1 Listar productos (80),22.7,True,1796774150.3756306
+10,1,O3 Abrir ficha de producto,61.9,True,1796774150.389979
+10,6,O3 Abrir ficha de producto,71.4,True,1796774150.39704
+10,0,O2 Buscar producto por texto,19.8,True,1796774150.5059066
+10,7,O1 Listar productos (80),34.8,True,1796774150.51119
+10,8,O3 Abrir ficha de producto,46.8,True,1796774150.5153358
+10,1,O4 Consultar existencias (80),44.7,True,1796774150.7137077
+10,9,O3 Abrir ficha de producto,38.1,True,1796774150.7544165
+10,5,O3 Abrir ficha de producto,35.5,True,1796774150.8097732
+10,4,O4 Consultar existencias (80),36.5,True,1796774150.8652387
+10,6,O5 Listar reglas de reabastecimiento,38.9,True,1796774150.9126227
+10,0,O2 Buscar producto por texto,51.5,True,1796774150.9198623
+10,8,O4 Consultar existencias (80),32.2,True,1796774151.0530477
+10,5,O3 Abrir ficha de producto,43.9,True,1796774151.2355843
+10,8,O1 Listar productos (80),27.3,True,1796774151.6530776
+20,0,O5 Listar reglas de reabastecimiento,93.4,True,1796774162.0112655
+20,11,O2 Buscar producto por texto,113.3,True,1796774162.0120122
+20,17,O2 Buscar producto por texto,199.1,True,1796774162.010862
+20,13,O3 Abrir ficha de producto,203.3,True,1796774162.0104218
+20,4,O2 Buscar producto por texto,238.3,True,1796774162.0122192
+20,16,O3 Abrir ficha de producto,270.7,True,1796774162.0107005
+20,8,O3 Abrir ficha de producto,363.7,True,1796774162.0109966
+20,5,O2 Buscar producto por texto,407.7,True,1796774162.011927
+20,2,O4 Consultar existencias (80),419.2,True,1796774162.0117204
+20,19,O3 Abrir ficha de producto,430.6,True,1796774162.0113862
+20,3,O3 Abrir ficha de producto,439.9,True,1796774162.0114686
+20,9,O4 Consultar existencias (80),449.6,True,1796774162.0110848
+20,14,O3 Abrir ficha de producto,450.9,True,1796774162.0123434
+20,12,O5 Listar reglas de reabastecimiento,453.1,True,1796774162.011184
+20,18,O2 Buscar producto por texto,464.6,True,1796774162.0107813
+20,10,O3 Abrir ficha de producto,468.1,True,1796774162.0128243
+20,15,O4 Consultar existencias (80),485.1,True,1796774162.012127
+20,7,O4 Consultar existencias (80),506.7,True,1796774162.0116115
+20,6,O4 Consultar existencias (80),500.0,True,1796774162.020989
+20,1,O3 Abrir ficha de producto,511.3,True,1796774162.0118396
+20,17,O1 Listar productos (80),38.2,True,1796774162.4956431
+20,11,O3 Abrir ficha de producto,31.0,True,1796774162.5620923
+20,13,O4 Consultar existencias (80),30.1,True,1796774162.5909336
+20,0,O4 Consultar existencias (80),58.4,True,1796774162.6376898
+20,2,O5 Listar reglas de reabastecimiento,37.6,True,1796774162.6791182
+20,4,O5 Listar reglas de reabastecimiento,41.4,True,1796774162.6780052
+20,10,O4 Consultar existencias (80),72.1,True,1796774162.7387657
+20,19,O1 Listar productos (80),85.2,True,1796774162.7488005
+20,8,O2 Buscar producto por texto,89.6,True,1796774162.74778
+20,9,O5 Listar reglas de reabastecimiento,90.9,True,1796774162.7666953
+20,5,O3 Abrir ficha de producto,131.4,True,1796774162.7518287
+20,16,O2 Buscar producto por texto,111.3,True,1796774162.7763593
+20,18,O5 Listar reglas de reabastecimiento,94.7,True,1796774162.8084576
+20,15,O3 Abrir ficha de producto,100.9,True,1796774162.8054771
+20,12,O3 Abrir ficha de producto,165.2,True,1796774162.7718487
+20,1,O1 Listar productos (80),56.8,True,1796774162.8834295
+20,14,O4 Consultar existencias (80),108.2,True,1796774162.8816373
+20,7,O4 Consultar existencias (80),89.5,True,1796774162.9494421
+20,11,O3 Abrir ficha de producto,112.8,True,1796774162.9284785
+20,17,O5 Listar reglas de reabastecimiento,109.9,True,1796774162.9572618
+20,0,O5 Listar reglas de reabastecimiento,91.7,True,1796774162.9807959
+20,3,O1 Listar productos (80),91.0,True,1796774162.998664
+20,4,O1 Listar productos (80),69.4,True,1796774163.0518453
+20,6,O3 Abrir ficha de producto,146.8,True,1796774162.9750733
+20,2,O1 Listar productos (80),70.9,True,1796774163.058145
+20,13,O2 Buscar producto por texto,41.9,True,1796774163.0938337
+20,19,O5 Listar reglas de reabastecimiento,15.9,True,1796774163.2009878
+20,5,O5 Listar reglas de reabastecimiento,15.9,True,1796774163.2193146
+20,9,O1 Listar productos (80),17.5,True,1796774163.248448
+20,10,O1 Listar productos (80),27.0,True,1796774163.2691345
+20,12,O4 Consultar existencias (80),36.6,True,1796774163.2681086
+20,11,O2 Buscar producto por texto,15.1,True,1796774163.3165972
+20,17,O4 Consultar existencias (80),39.6,True,1796774163.3298585
+20,8,O3 Abrir ficha de producto,89.5,True,1796774163.3488398
+20,15,O5 Listar reglas de reabastecimiento,67.9,True,1796774163.3711112
+20,18,O3 Abrir ficha de producto,89.9,True,1796774163.3583162
+20,7,O1 Listar productos (80),62.1,True,1796774163.4624326
+20,6,O4 Consultar existencias (80),134.3,True,1796774163.3912385
+20,2,O2 Buscar producto por texto,78.9,True,1796774163.4538746
+20,16,O3 Abrir ficha de producto,148.7,True,1796774163.3914
+20,14,O3 Abrir ficha de producto,142.9,True,1796774163.4422498
+20,1,O4 Consultar existencias (80),145.9,True,1796774163.45281
+20,5,O4 Consultar existencias (80),127.7,True,1796774163.4891264
+20,4,O5 Listar reglas de reabastecimiento,79.4,True,1796774163.5641537
+20,13,O3 Abrir ficha de producto,111.1,True,1796774163.5630865
+20,9,O3 Abrir ficha de producto,112.7,True,1796774163.5749626
+20,10,O4 Consultar existencias (80),118.2,True,1796774163.5714395
+20,0,O5 Listar reglas de reabastecimiento,65.4,True,1796774163.6618834
+20,18,O5 Listar reglas de reabastecimiento,70.8,True,1796774163.6633837
+20,19,O5 Listar reglas de reabastecimiento,59.3,True,1796774163.6899767
+20,3,O3 Abrir ficha de producto,85.5,True,1796774163.6674335
+20,17,O5 Listar reglas de reabastecimiento,47.0,True,1796774163.709266
+20,15,O2 Buscar producto por texto,13.2,True,1796774163.7704968
+20,11,O5 Listar reglas de reabastecimiento,20.3,True,1796774163.7950473
+20,12,O5 Listar reglas de reabastecimiento,22.0,True,1796774163.7995596
+20,16,O1 Listar productos (80),35.3,True,1796774163.82008
+20,1,O5 Listar reglas de reabastecimiento,38.2,True,1796774163.8213801
+20,6,O1 Listar productos (80),37.5,True,1796774163.8274734
+20,4,O2 Buscar producto por texto,28.2,True,1796774163.8701446
+20,8,O4 Consultar existencias (80),64.4,True,1796774163.8346984
+20,14,O5 Listar reglas de reabastecimiento,32.8,True,1796774163.873055
+20,5,O4 Consultar existencias (80),65.2,True,1796774163.9818816
+20,3,O2 Buscar producto por texto,49.7,True,1796774164.0256677
+20,2,O5 Listar reglas de reabastecimiento,46.5,True,1796774164.0352256
+20,19,O2 Buscar producto por texto,66.3,True,1796774164.085346
+20,7,O3 Abrir ficha de producto,109.7,True,1796774164.0486765
+20,0,O3 Abrir ficha de producto,105.2,True,1796774164.057824
+20,18,O4 Consultar existencias (80),126.4,True,1796774164.0618982
+20,16,O2 Buscar producto por texto,40.0,True,1796774164.1527836
+20,9,O2 Buscar producto por texto,59.7,True,1796774164.1345198
+20,4,O5 Listar reglas de reabastecimiento,28.0,True,1796774164.18351
+20,1,O2 Buscar producto por texto,25.4,True,1796774164.2318568
+20,10,O2 Buscar producto por texto,26.6,True,1796774164.2317271
+20,15,O2 Buscar producto por texto,26.2,True,1796774164.2878225
+20,13,O3 Abrir ficha de producto,54.7,True,1796774164.267237
+20,17,O1 Listar productos (80),18.7,True,1796774164.3524618
+20,11,O2 Buscar producto por texto,16.8,True,1796774164.3632503
+20,6,O5 Listar reglas de reabastecimiento,46.5,True,1796774164.4079604
+20,18,O5 Listar reglas de reabastecimiento,63.4,True,1796774164.4134603
+20,9,O4 Consultar existencias (80),79.1,True,1796774164.4085424
+20,12,O1 Listar productos (80),87.7,True,1796774164.4144852
+20,14,O2 Buscar producto por texto,95.6,True,1796774164.4175744
+20,8,O5 Listar reglas de reabastecimiento,70.6,True,1796774164.4442954
+20,0,O3 Abrir ficha de producto,113.3,True,1796774164.416345
+20,5,O1 Listar productos (80),33.6,True,1796774164.5192614
+20,3,O4 Consultar existencias (80),64.3,True,1796774164.4890096
+20,1,O3 Abrir ficha de producto,41.2,True,1796774164.5648882
+20,2,O3 Abrir ficha de producto,59.7,True,1796774164.5731022
+20,19,O1 Listar productos (80),39.4,True,1796774164.5952528
+20,13,O2 Buscar producto por texto,40.2,True,1796774164.5967643
+20,7,O2 Buscar producto por texto,17.1,True,1796774164.6505802
+20,16,O2 Buscar producto por texto,20.0,True,1796774164.6596189
+20,10,O4 Consultar existencias (80),37.9,True,1796774164.6751034
+20,15,O2 Buscar producto por texto,24.1,True,1796774164.6971893
+20,4,O4 Consultar existencias (80),58.0,True,1796774164.7280161
+20,5,O2 Buscar producto por texto,51.4,True,1796774164.776982
+20,11,O4 Consultar existencias (80),90.7,True,1796774164.746165
+20,12,O3 Abrir ficha de producto,131.3,True,1796774164.7654781
+20,6,O4 Consultar existencias (80),148.1,True,1796774164.800579
+20,17,O1 Listar productos (80),115.2,True,1796774164.844148
+20,19,O2 Buscar producto por texto,95.8,True,1796774164.8716156
+20,14,O4 Consultar existencias (80),139.3,True,1796774164.8435493
+20,9,O2 Buscar producto por texto,111.4,True,1796774164.8745248
+20,18,O1 Listar productos (80),123.7,True,1796774164.8948224
+20,7,O2 Buscar producto por texto,72.8,True,1796774164.9647715
+20,0,O5 Listar reglas de reabastecimiento,129.7,True,1796774164.9184752
+20,8,O1 Listar productos (80),78.7,True,1796774165.001104
+20,16,O4 Consultar existencias (80),118.8,True,1796774164.965416
+20,3,O3 Abrir ficha de producto,190.1,True,1796774164.8968625
+20,1,O5 Listar reglas de reabastecimiento,83.3,True,1796774165.0083027
+20,13,O5 Listar reglas de reabastecimiento,14.9,True,1796774165.1027317
+20,10,O3 Abrir ficha de producto,28.8,True,1796774165.1280644
+20,2,O4 Consultar existencias (80),31.2,True,1796774165.1807613
+20,17,O2 Buscar producto por texto,17.0,True,1796774165.2060323
+20,19,O2 Buscar producto por texto,15.5,True,1796774165.2436388
+20,11,O4 Consultar existencias (80),40.5,True,1796774165.261427
+20,15,O4 Consultar existencias (80),42.8,True,1796774165.2699916
+20,1,O5 Listar reglas de reabastecimiento,24.9,True,1796774165.295889
+20,4,O5 Listar reglas de reabastecimiento,44.8,True,1796774165.3740768
+20,5,O1 Listar productos (80),71.9,True,1796774165.4029722
+20,12,O3 Abrir ficha de producto,107.6,True,1796774165.3993893
+20,3,O5 Listar reglas de reabastecimiento,103.4,True,1796774165.433484
+20,16,O3 Abrir ficha de producto,163.6,True,1796774165.4000676
+20,2,O5 Listar reglas de reabastecimiento,119.0,True,1796774165.4569688
+20,17,O1 Listar productos (80),107.5,True,1796774165.481053
+20,15,O5 Listar reglas de reabastecimiento,66.4,True,1796774165.5334759
+20,6,O3 Abrir ficha de producto,178.2,True,1796774165.4248674
+20,7,O3 Abrir ficha de producto,159.5,True,1796774165.4970622
+20,13,O3 Abrir ficha de producto,167.6,True,1796774165.5024133
+20,14,O5 Listar reglas de reabastecimiento,109.8,True,1796774165.5625777
+20,8,O5 Listar reglas de reabastecimiento,114.7,True,1796774165.5963445
+20,18,O5 Listar reglas de reabastecimiento,131.0,True,1796774165.6081333
+20,9,O4 Consultar existencias (80),171.3,True,1796774165.5797656
+20,0,O1 Listar productos (80),141.8,True,1796774165.6142135
+20,10,O4 Consultar existencias (80),85.3,True,1796774165.6934335
+20,12,O5 Listar reglas de reabastecimiento,76.8,True,1796774165.7222495
+20,3,O1 Listar productos (80),83.5,True,1796774165.7544386
+20,11,O1 Listar productos (80),92.0,True,1796774165.7566235
+20,4,O2 Buscar producto por texto,54.5,True,1796774165.8043208
+20,1,O3 Abrir ficha de producto,101.0,True,1796774165.8006425
+20,19,O4 Consultar existencias (80),91.9,True,1796774165.8473136
+20,14,O4 Consultar existencias (80),110.2,True,1796774165.883591
+20,7,O4 Consultar existencias (80),87.1,True,1796774165.9183297
+20,13,O2 Buscar producto por texto,56.3,True,1796774165.9982727
+20,2,O5 Listar reglas de reabastecimiento,64.8,True,1796774166.0031104
+20,9,O4 Consultar existencias (80),124.3,True,1796774165.9589033
+20,5,O2 Buscar producto por texto,81.5,True,1796774166.0050774
+20,8,O3 Abrir ficha de producto,148.6,True,1796774165.9486492
+20,6,O1 Listar productos (80),52.4,True,1796774166.0491664
+20,17,O1 Listar productos (80),21.7,True,1796774166.1091821
+20,16,O2 Buscar producto por texto,21.4,True,1796774166.1332905
+20,11,O3 Abrir ficha de producto,46.8,True,1796774166.1461391
+20,3,O5 Listar reglas de reabastecimiento,40.7,True,1796774166.1615286
+20,12,O5 Listar reglas de reabastecimiento,58.1,True,1796774166.208736
+20,14,O1 Listar productos (80),68.7,True,1796774166.211286
+20,15,O3 Abrir ficha de producto,122.8,True,1796774166.1841717
+20,0,O5 Listar reglas de reabastecimiento,74.9,True,1796774166.25636
+20,10,O5 Listar reglas de reabastecimiento,84.9,True,1796774166.2806613
+20,18,O1 Listar productos (80),137.8,True,1796774166.2868772
+20,19,O3 Abrir ficha de producto,257.5,True,1796774166.2351186
+20,4,O1 Listar productos (80),182.4,True,1796774166.3461738
+20,5,O5 Listar reglas de reabastecimiento,261.0,True,1796774166.2938287
+20,1,O4 Consultar existencias (80),303.6,True,1796774166.3784106
+20,7,O4 Consultar existencias (80),318.1,True,1796774166.3816752
+20,16,O1 Listar productos (80),263.0,True,1796774166.4518783
+20,13,O1 Listar productos (80),228.3,True,1796774166.4905305
+20,6,O4 Consultar existencias (80),269.3,True,1796774166.4579341
+20,9,O4 Consultar existencias (80),270.4,True,1796774166.4770775
+20,11,O1 Listar productos (80),254.2,True,1796774166.50007
+20,14,O5 Listar reglas de reabastecimiento,238.6,True,1796774166.5475318
+20,17,O2 Buscar producto por texto,243.7,True,1796774166.5434842
+20,0,O1 Listar productos (80),185.8,True,1796774166.618506
+20,2,O3 Abrir ficha de producto,301.9,True,1796774166.5045757
+20,8,O2 Buscar producto por texto,144.1,True,1796774166.6759546
+20,3,O3 Abrir ficha de producto,272.7,True,1796774166.5751956
+20,19,O5 Listar reglas de reabastecimiento,66.3,True,1796774166.7907543
+20,15,O3 Abrir ficha de producto,202.7,True,1796774166.6552188
+20,12,O2 Buscar producto por texto,52.6,True,1796774166.815031
+20,10,O4 Consultar existencias (80),94.0,True,1796774166.7879033
+20,5,O1 Listar productos (80),27.0,True,1796774166.861878
+20,7,O1 Listar productos (80),18.7,True,1796774166.9150226
+20,18,O3 Abrir ficha de producto,40.0,True,1796774166.9484274
+20,9,O5 Listar reglas de reabastecimiento,19.4,True,1796774166.9942186
+20,2,O5 Listar reglas de reabastecimiento,26.8,True,1796774167.020834
+20,4,O5 Listar reglas de reabastecimiento,28.8,True,1796774167.0300512
+20,19,O1 Listar productos (80),19.7,True,1796774167.0765061
+20,10,O5 Listar reglas de reabastecimiento,24.7,True,1796774167.0859003
+20,15,O3 Abrir ficha de producto,35.7,True,1796774167.0945044
+20,17,O1 Listar productos (80),27.4,True,1796774167.130052
+20,11,O1 Listar productos (80),26.9,True,1796774167.1338654
+20,12,O5 Listar reglas de reabastecimiento,29.2,True,1796774167.1799042
+20,13,O4 Consultar existencias (80),38.9,True,1796774167.1719778
+20,16,O2 Buscar producto por texto,23.8,True,1796774167.1983516
+20,6,O2 Buscar producto por texto,21.7,True,1796774167.213055
+20,18,O5 Listar reglas de reabastecimiento,22.9,True,1796774167.2171028
+20,14,O2 Buscar producto por texto,20.5,True,1796774167.2532728
+20,1,O1 Listar productos (80),47.5,True,1796774167.2578337
+20,9,O2 Buscar producto por texto,40.7,True,1796774167.2811966
+20,0,O4 Consultar existencias (80),65.7,True,1796774167.2573524
+20,8,O1 Listar productos (80),51.0,True,1796774167.2806075
+20,7,O2 Buscar producto por texto,19.4,True,1796774167.3236134
+20,5,O4 Consultar existencias (80),29.1,True,1796774167.3366892
+20,19,O3 Abrir ficha de producto,32.2,True,1796774167.3886616
+20,15,O5 Listar reglas de reabastecimiento,18.3,True,1796774167.4278405
+20,3,O1 Listar productos (80),27.2,True,1796774167.4365354
+20,4,O4 Consultar existencias (80),73.9,True,1796774167.4574292
+20,10,O4 Consultar existencias (80),95.8,True,1796774167.4684858
+20,2,O4 Consultar existencias (80),102.4,True,1796774167.4641604
+20,14,O5 Listar reglas de reabastecimiento,104.1,True,1796774167.482176
+20,13,O5 Listar reglas de reabastecimiento,114.9,True,1796774167.478045
+20,12,O3 Abrir ficha de producto,120.8,True,1796774167.4786427
+20,17,O3 Abrir ficha de producto,107.4,True,1796774167.5237095
+20,6,O2 Buscar producto por texto,35.9,True,1796774167.5954182
+20,11,O3 Abrir ficha de producto,60.0,True,1796774167.5838542
+20,5,O5 Listar reglas de reabastecimiento,26.5,True,1796774167.6261888
+20,19,O5 Listar reglas de reabastecimiento,23.6,True,1796774167.6916604
+20,3,O1 Listar productos (80),39.9,True,1796774167.700146
+20,15,O1 Listar productos (80),43.8,True,1796774167.7022214
+20,16,O2 Buscar producto por texto,36.2,True,1796774167.7251642
+20,0,O4 Consultar existencias (80),58.1,True,1796774167.7304294
+20,4,O2 Buscar producto por texto,46.5,True,1796774167.765593
+20,2,O5 Listar reglas de reabastecimiento,41.3,True,1796774167.7758486
+20,9,O4 Consultar existencias (80),68.0,True,1796774167.749727
+20,18,O1 Listar productos (80),18.7,True,1796774167.8341322
+20,8,O3 Abrir ficha de producto,39.2,True,1796774167.8613598
+20,14,O2 Buscar producto por texto,23.2,True,1796774167.882172
+20,7,O4 Consultar existencias (80),44.0,True,1796774167.891944
+20,1,O3 Abrir ficha de producto,47.6,True,1796774167.898543
+20,13,O4 Consultar existencias (80),31.0,True,1796774167.9445693
+20,5,O5 Listar reglas de reabastecimiento,17.8,True,1796774167.9765434
+20,10,O2 Buscar producto por texto,31.0,True,1796774168.037657
+20,19,O1 Listar productos (80),63.2,True,1796774168.0530834
+20,15,O3 Abrir ficha de producto,78.8,True,1796774168.0443065
+20,9,O4 Consultar existencias (80),119.8,True,1796774168.0455208
+20,11,O3 Abrir ficha de producto,100.1,True,1796774168.0710588
+20,6,O4 Consultar existencias (80),94.3,True,1796774168.1041772
+20,17,O4 Consultar existencias (80),126.0,True,1796774168.101718
+20,8,O3 Abrir ficha de producto,126.0,True,1796774168.1091645
+20,12,O2 Buscar producto por texto,96.7,True,1796774168.1775017
+20,2,O1 Listar productos (80),77.3,True,1796774168.2090585
+20,13,O1 Listar productos (80),110.2,True,1796774168.1789813
+20,3,O3 Abrir ficha de producto,136.7,True,1796774168.1765916
+20,16,O4 Consultar existencias (80),81.2,True,1796774168.262004
+20,5,O3 Abrir ficha de producto,101.5,True,1796774168.243598
+20,18,O1 Listar productos (80),46.5,True,1796774168.299246
+20,14,O2 Buscar producto por texto,15.7,True,1796774168.3493655
+20,4,O5 Listar reglas de reabastecimiento,39.7,True,1796774168.3855832
+20,0,O3 Abrir ficha de producto,54.5,True,1796774168.3711655
+20,1,O5 Listar reglas de reabastecimiento,44.1,True,1796774168.40015
+20,17,O2 Buscar producto por texto,54.4,True,1796774168.5103106
+20,11,O4 Consultar existencias (80),78.3,True,1796774168.4902673
+20,9,O5 Listar reglas de reabastecimiento,57.6,True,1796774168.5299745
+20,7,O2 Buscar producto por texto,78.0,True,1796774168.5161507
+20,10,O2 Buscar producto por texto,43.7,True,1796774168.607466
+20,12,O3 Abrir ficha de producto,90.4,True,1796774168.564539
+20,3,O5 Listar reglas de reabastecimiento,65.7,True,1796774168.6053796
+20,16,O4 Consultar existencias (80),105.1,True,1796774168.5961943
+20,13,O4 Consultar existencias (80),104.3,True,1796774168.6202788
+20,15,O4 Consultar existencias (80),110.2,True,1796774168.6192126
+20,6,O4 Consultar existencias (80),91.0,True,1796774168.6442566
+20,18,O2 Buscar producto por texto,17.9,True,1796774168.7610343
+20,2,O5 Listar reglas de reabastecimiento,26.8,True,1796774168.7643716
+20,1,O5 Listar reglas de reabastecimiento,18.4,True,1796774168.7839158
+20,14,O5 Listar reglas de reabastecimiento,17.4,True,1796774168.8118846
+20,8,O3 Abrir ficha de producto,31.2,True,1796774168.8310459
+20,7,O5 Listar reglas de reabastecimiento,17.8,True,1796774168.8632104
+20,0,O4 Consultar existencias (80),31.2,True,1796774168.9034274
+20,4,O4 Consultar existencias (80),33.7,True,1796774169.0143197
+20,10,O2 Buscar producto por texto,22.9,True,1796774169.12431
+20,12,O3 Abrir ficha de producto,56.6,True,1796774169.1002014
+20,3,O1 Listar productos (80),23.5,True,1796774169.1669056
+20,7,O1 Listar productos (80),31.1,True,1796774169.169497
+20,16,O5 Listar reglas de reabastecimiento,16.8,True,1796774169.2218325
+20,1,O2 Buscar producto por texto,22.5,True,1796774169.2684562
+20,6,O4 Consultar existencias (80),36.2,True,1796774169.270707
+20,18,O5 Listar reglas de reabastecimiento,17.1,True,1796774169.3318796
+20,0,O1 Listar productos (80),22.2,True,1796774169.3459718
+20,8,O1 Listar productos (80),19.8,True,1796774169.363204
+20,8,O5 Listar reglas de reabastecimiento,57.4,True,1796774169.632771
+20,6,O3 Abrir ficha de producto,61.2,True,1796774169.6575391
